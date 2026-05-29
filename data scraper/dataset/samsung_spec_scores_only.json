@@ -1,0 +1,1390 @@
+[
+    {
+        "spec_score": "72",
+        "name": "samsung galaxy a03s 64gb"
+    },
+    {
+        "spec_score": "72",
+        "name": "samsung galaxy a03s"
+    },
+    {
+        "spec_score": "72",
+        "name": "samsung galaxy a04"
+    },
+    {
+        "spec_score": "73",
+        "name": "samsung galaxy a03"
+    },
+    {
+        "spec_score": "89",
+        "name": "samsung e1200"
+    },
+    {
+        "spec_score": "69",
+        "name": "samsung galaxy a03 core"
+    },
+    {
+        "spec_score": "72",
+        "name": "samsung galaxy a04e 64gb"
+    },
+    {
+        "spec_score": "72",
+        "name": "samsung galaxy a04e 128gb"
+    },
+    {
+        "spec_score": "72",
+        "name": "samsung galaxy a04e"
+    },
+    {
+        "spec_score": "75",
+        "name": "samsung galaxy a05 128gb"
+    },
+    {
+        "spec_score": "72",
+        "name": "samsung galaxy a04s"
+    },
+    {
+        "spec_score": "72",
+        "name": "samsung galaxy a04s 128gb"
+    },
+    {
+        "spec_score": "75",
+        "name": "samsung galaxy a05"
+    },
+    {
+        "spec_score": "78",
+        "name": "samsung galaxy a05s 4gb ram"
+    },
+    {
+        "spec_score": "77",
+        "name": "samsung galaxy a06 5g 6gb ram"
+    },
+    {
+        "spec_score": "75",
+        "name": "samsung galaxy a06 128gb"
+    },
+    {
+        "spec_score": "77",
+        "name": "samsung galaxy a06 5g 128gb"
+    },
+    {
+        "spec_score": "76",
+        "name": "samsung galaxy a06 5g"
+    },
+    {
+        "spec_score": "75",
+        "name": "samsung galaxy a06"
+    },
+    {
+        "spec_score": "77",
+        "name": "samsung galaxy a07"
+    },
+    {
+        "spec_score": "77",
+        "name": "samsung galaxy a07 5g 6gb ram"
+    },
+    {
+        "spec_score": "77",
+        "name": "samsung galaxy a07 5g"
+    },
+    {
+        "spec_score": "70",
+        "name": "samsung galaxy a10"
+    },
+    {
+        "spec_score": "72",
+        "name": "samsung galaxy a10s 3gb ram"
+    },
+    {
+        "spec_score": "72",
+        "name": "samsung galaxy a10s"
+    },
+    {
+        "spec_score": "74",
+        "name": "samsung galaxy a12 exynos 850 128gb"
+    },
+    {
+        "spec_score": "74",
+        "name": "samsung galaxy a12 128gb"
+    },
+    {
+        "spec_score": "76",
+        "name": "samsung galaxy a13 4g 128gb"
+    },
+    {
+        "spec_score": "74",
+        "name": "samsung galaxy a12"
+    },
+    {
+        "spec_score": "76",
+        "name": "samsung galaxy a13 4g 6gb ram"
+    },
+    {
+        "spec_score": "76",
+        "name": "samsung galaxy a13 4g"
+    },
+    {
+        "spec_score": "74",
+        "name": "samsung galaxy a14 128gb"
+    },
+    {
+        "spec_score": "79",
+        "name": "samsung galaxy a14 5g 128gb"
+    },
+    {
+        "spec_score": "79",
+        "name": "samsung galaxy a14 5g 4gb ram"
+    },
+    {
+        "spec_score": "79",
+        "name": "samsung galaxy a14 5g"
+    },
+    {
+        "spec_score": "80",
+        "name": "samsung galaxy a14 5g 8gb ram"
+    },
+    {
+        "spec_score": "79",
+        "name": "samsung galaxy a15 5g 256gb"
+    },
+    {
+        "spec_score": "78",
+        "name": "samsung galaxy a15 5g 6gb ram"
+    },
+    {
+        "spec_score": "79",
+        "name": "samsung galaxy a15 5g"
+    },
+    {
+        "spec_score": "78",
+        "name": "samsung galaxy a16 6gb ram"
+    },
+    {
+        "spec_score": "79",
+        "name": "samsung galaxy a16 256gb"
+    },
+    {
+        "spec_score": "81",
+        "name": "samsung galaxy a17 256gb 8gb ram"
+    },
+    {
+        "spec_score": "79",
+        "name": "samsung galaxy a16"
+    },
+    {
+        "spec_score": "81",
+        "name": "samsung galaxy a17 8gb ram"
+    },
+    {
+        "spec_score": "81",
+        "name": "samsung galaxy a17"
+    },
+    {
+        "spec_score": "70",
+        "name": "samsung galaxy a2 core"
+    },
+    {
+        "spec_score": "71",
+        "name": "samsung galaxy a20s"
+    },
+    {
+        "spec_score": "76",
+        "name": "samsung galaxy a21s 6gb ram"
+    },
+    {
+        "spec_score": "76",
+        "name": "samsung galaxy a21s 128gb"
+    },
+    {
+        "spec_score": "76",
+        "name": "samsung galaxy a21s"
+    },
+    {
+        "spec_score": "78",
+        "name": "samsung galaxy a22 5g 8gb ram"
+    },
+    {
+        "spec_score": "78",
+        "name": "samsung galaxy a22 5g"
+    },
+    {
+        "spec_score": "79",
+        "name": "samsung galaxy a22"
+    },
+    {
+        "spec_score": "80",
+        "name": "samsung galaxy a23 5g 8gb ram"
+    },
+    {
+        "spec_score": "80",
+        "name": "samsung galaxy a23 5g"
+    },
+    {
+        "spec_score": "81",
+        "name": "samsung galaxy a23 8gb ram"
+    },
+    {
+        "spec_score": "80",
+        "name": "samsung galaxy a23"
+    },
+    {
+        "spec_score": "81",
+        "name": "samsung galaxy a25 5g 256gb"
+    },
+    {
+        "spec_score": "81",
+        "name": "samsung galaxy a25 5g"
+    },
+    {
+        "spec_score": "82",
+        "name": "samsung galaxy a26 256gb"
+    },
+    {
+        "spec_score": "83",
+        "name": "samsung galaxy a26 6gb ram"
+    },
+    {
+        "spec_score": "82",
+        "name": "samsung galaxy a26"
+    },
+    {
+        "spec_score": "75",
+        "name": "samsung galaxy a30s"
+    },
+    {
+        "spec_score": "77",
+        "name": "samsung galaxy a31"
+    },
+    {
+        "spec_score": "78",
+        "name": "samsung galaxy a32 4g 8gb ram"
+    },
+    {
+        "spec_score": "82",
+        "name": "samsung galaxy a33 5g 8gb ram"
+    },
+    {
+        "spec_score": "77",
+        "name": "samsung galaxy a32 4g"
+    },
+    {
+        "spec_score": "83",
+        "name": "samsung galaxy a34 256gb"
+    },
+    {
+        "spec_score": "82",
+        "name": "samsung galaxy a33 5g"
+    },
+    {
+        "spec_score": "83",
+        "name": "samsung galaxy a34"
+    },
+    {
+        "spec_score": "84",
+        "name": "samsung galaxy a35 256gb"
+    },
+    {
+        "spec_score": "84",
+        "name": "samsung galaxy a35"
+    },
+    {
+        "spec_score": "84",
+        "name": "samsung galaxy a36 12gb ram"
+    },
+    {
+        "spec_score": "84",
+        "name": "samsung galaxy a36 256gb"
+    },
+    {
+        "spec_score": "85",
+        "name": "samsung galaxy a37"
+    },
+    {
+        "spec_score": "76",
+        "name": "samsung galaxy a50 6gb ram"
+    },
+    {
+        "spec_score": "84",
+        "name": "samsung galaxy a36"
+    },
+    {
+        "spec_score": "76",
+        "name": "samsung galaxy a50"
+    },
+    {
+        "spec_score": "74",
+        "name": "samsung galaxy a50s 6gb ram"
+    },
+    {
+        "spec_score": "73",
+        "name": "samsung galaxy a50s"
+    },
+    {
+        "spec_score": "78",
+        "name": "samsung galaxy a51"
+    },
+    {
+        "spec_score": "81",
+        "name": "samsung galaxy a52 8gb ram"
+    },
+    {
+        "spec_score": "81",
+        "name": "samsung galaxy a52"
+    },
+    {
+        "spec_score": "85",
+        "name": "samsung galaxy a52s 5g"
+    },
+    {
+        "spec_score": "85",
+        "name": "samsung galaxy a52s 5g 8gb ram"
+    },
+    {
+        "spec_score": "82",
+        "name": "samsung galaxy a53 5g 256gb"
+    },
+    {
+        "spec_score": "82",
+        "name": "samsung galaxy a53 5g 8gb ram"
+    },
+    {
+        "spec_score": "82",
+        "name": "samsung galaxy a53 5g"
+    },
+    {
+        "spec_score": "85",
+        "name": "samsung galaxy a54 5g"
+    },
+    {
+        "spec_score": "86",
+        "name": "samsung galaxy a55 12gb ram"
+    },
+    {
+        "spec_score": "85",
+        "name": "samsung galaxy a54 5g 256gb"
+    },
+    {
+        "spec_score": "86",
+        "name": "samsung galaxy a55 256gb"
+    },
+    {
+        "spec_score": "86",
+        "name": "samsung galaxy a55"
+    },
+    {
+        "spec_score": "87",
+        "name": "samsung galaxy a56 12gb ram"
+    },
+    {
+        "spec_score": "87",
+        "name": "samsung galaxy a56 256gb"
+    },
+    {
+        "spec_score": "89",
+        "name": "samsung galaxy a57"
+    },
+    {
+        "spec_score": "87",
+        "name": "samsung galaxy a56"
+    },
+    {
+        "spec_score": "74",
+        "name": "samsung galaxy a6 64gb"
+    },
+    {
+        "spec_score": "70",
+        "name": "samsung galaxy a7 2017"
+    },
+    {
+        "spec_score": "75",
+        "name": "samsung galaxy a7 2018"
+    },
+    {
+        "spec_score": "78",
+        "name": "samsung galaxy a70"
+    },
+    {
+        "spec_score": "80",
+        "name": "samsung galaxy a70s 8gb ram"
+    },
+    {
+        "spec_score": "80",
+        "name": "samsung galaxy a70s"
+    },
+    {
+        "spec_score": "81",
+        "name": "samsung galaxy a71"
+    },
+    {
+        "spec_score": "86",
+        "name": "samsung galaxy a73 5g"
+    },
+    {
+        "spec_score": "81",
+        "name": "samsung galaxy a72"
+    },
+    {
+        "spec_score": "86",
+        "name": "samsung galaxy a73 5g 256gb"
+    },
+    {
+        "spec_score": "74",
+        "name": "samsung galaxy a8 plus 2018"
+    },
+    {
+        "spec_score": "78",
+        "name": "samsung galaxy a9 2018"
+    },
+    {
+        "spec_score": "79",
+        "name": "samsung galaxy a80"
+    },
+    {
+        "spec_score": "71",
+        "name": "samsung galaxy f02s"
+    },
+    {
+        "spec_score": "71",
+        "name": "samsung galaxy f02s 64gb"
+    },
+    {
+        "spec_score": "74",
+        "name": "samsung galaxy f05"
+    },
+    {
+        "spec_score": "77",
+        "name": "samsung galaxy f06 64gb"
+    },
+    {
+        "spec_score": "77",
+        "name": "samsung galaxy f06 6gb ram"
+    },
+    {
+        "spec_score": "77",
+        "name": "samsung galaxy f06"
+    },
+    {
+        "spec_score": "77",
+        "name": "samsung galaxy f07"
+    },
+    {
+        "spec_score": "74",
+        "name": "samsung galaxy f12 128gb"
+    },
+    {
+        "spec_score": "74",
+        "name": "samsung galaxy f12"
+    },
+    {
+        "spec_score": "72",
+        "name": "samsung galaxy f13 128gb"
+    },
+    {
+        "spec_score": "72",
+        "name": "samsung galaxy f13"
+    },
+    {
+        "spec_score": "79",
+        "name": "samsung galaxy f14 5g 6gb ram"
+    },
+    {
+        "spec_score": "78",
+        "name": "samsung galaxy f15 6gb ram"
+    },
+    {
+        "spec_score": "78",
+        "name": "samsung galaxy f14 5g"
+    },
+    {
+        "spec_score": "78",
+        "name": "samsung galaxy f15 8gb ram"
+    },
+    {
+        "spec_score": "78",
+        "name": "samsung galaxy f15"
+    },
+    {
+        "spec_score": "78",
+        "name": "samsung galaxy f16 5g 8gb ram"
+    },
+    {
+        "spec_score": "78",
+        "name": "samsung galaxy f16 5g 6gb ram"
+    },
+    {
+        "spec_score": "77",
+        "name": "samsung galaxy f16 5g"
+    },
+    {
+        "spec_score": "81",
+        "name": "samsung galaxy f17 6gb ram"
+    },
+    {
+        "spec_score": "81",
+        "name": "samsung galaxy f17 8gb ram"
+    },
+    {
+        "spec_score": "76",
+        "name": "samsung galaxy f22 128gb"
+    },
+    {
+        "spec_score": "78",
+        "name": "samsung galaxy f23 5g 6gb ram"
+    },
+    {
+        "spec_score": "76",
+        "name": "samsung galaxy f22"
+    },
+    {
+        "spec_score": "81",
+        "name": "samsung galaxy f34 8gb ram"
+    },
+    {
+        "spec_score": "78",
+        "name": "samsung galaxy f23 5g"
+    },
+    {
+        "spec_score": "81",
+        "name": "samsung galaxy f34"
+    },
+    {
+        "spec_score": "83",
+        "name": "samsung galaxy f36 8gb ram"
+    },
+    {
+        "spec_score": "83",
+        "name": "samsung galaxy f36"
+    },
+    {
+        "spec_score": "78",
+        "name": "samsung galaxy f41 128gb"
+    },
+    {
+        "spec_score": "77",
+        "name": "samsung galaxy f42"
+    },
+    {
+        "spec_score": "77",
+        "name": "samsung galaxy f42 8gb ram"
+    },
+    {
+        "spec_score": "78",
+        "name": "samsung galaxy f41"
+    },
+    {
+        "spec_score": "84",
+        "name": "samsung galaxy f54"
+    },
+    {
+        "spec_score": "84",
+        "name": "samsung galaxy f55 5g 12gb ram"
+    },
+    {
+        "spec_score": "83",
+        "name": "samsung galaxy f55 5g 256gb"
+    },
+    {
+        "spec_score": "83",
+        "name": "samsung galaxy f55 5g"
+    },
+    {
+        "spec_score": "85",
+        "name": "samsung galaxy f56"
+    },
+    {
+        "spec_score": "86",
+        "name": "samsung galaxy f56 256gb"
+    },
+    {
+        "spec_score": "81",
+        "name": "samsung galaxy f62 8gb ram"
+    },
+    {
+        "spec_score": "81",
+        "name": "samsung galaxy f62"
+    },
+    {
+        "spec_score": "76",
+        "name": "samsung galaxy f70e 6gb ram"
+    },
+    {
+        "spec_score": "76",
+        "name": "samsung galaxy f70e"
+    },
+    {
+        "spec_score": "67",
+        "name": "samsung galaxy j2 2018"
+    },
+    {
+        "spec_score": "57",
+        "name": "samsung galaxy j1 2016"
+    },
+    {
+        "spec_score": "85",
+        "name": "samsung galaxy fold 2"
+    },
+    {
+        "spec_score": "65",
+        "name": "samsung galaxy j2"
+    },
+    {
+        "spec_score": "70",
+        "name": "samsung galaxy j2 core"
+    },
+    {
+        "spec_score": "66",
+        "name": "samsung galaxy j3 pro"
+    },
+    {
+        "spec_score": "68",
+        "name": "samsung galaxy j4 plus"
+    },
+    {
+        "spec_score": "68",
+        "name": "samsung galaxy j6 plus"
+    },
+    {
+        "spec_score": "73",
+        "name": "samsung galaxy j6"
+    },
+    {
+        "spec_score": "72",
+        "name": "samsung galaxy j6 64gb"
+    },
+    {
+        "spec_score": "70",
+        "name": "samsung galaxy j7"
+    },
+    {
+        "spec_score": "71",
+        "name": "samsung galaxy j7 max"
+    },
+    {
+        "spec_score": "71",
+        "name": "samsung galaxy j7 prime 32gb"
+    },
+    {
+        "spec_score": "74",
+        "name": "samsung galaxy j8 2018"
+    },
+    {
+        "spec_score": "70",
+        "name": "samsung galaxy m01 core"
+    },
+    {
+        "spec_score": "70",
+        "name": "samsung galaxy m01"
+    },
+    {
+        "spec_score": "71",
+        "name": "samsung galaxy m01s"
+    },
+    {
+        "spec_score": "68",
+        "name": "samsung galaxy m02 3gb ram"
+    },
+    {
+        "spec_score": "70",
+        "name": "samsung galaxy m02s 64gb"
+    },
+    {
+        "spec_score": "70",
+        "name": "samsung galaxy m02s"
+    },
+    {
+        "spec_score": "71",
+        "name": "samsung galaxy m04 128gb"
+    },
+    {
+        "spec_score": "71",
+        "name": "samsung galaxy m04"
+    },
+    {
+        "spec_score": "74",
+        "name": "samsung galaxy m05"
+    },
+    {
+        "spec_score": "76",
+        "name": "samsung galaxy m06"
+    },
+    {
+        "spec_score": "76",
+        "name": "samsung galaxy m06 64gb"
+    },
+    {
+        "spec_score": "77",
+        "name": "samsung galaxy m07 4g"
+    },
+    {
+        "spec_score": "73",
+        "name": "samsung galaxy m11 64gb"
+    },
+    {
+        "spec_score": "76",
+        "name": "samsung galaxy m06 6gb ram"
+    },
+    {
+        "spec_score": "74",
+        "name": "samsung galaxy m13 128gb"
+    },
+    {
+        "spec_score": "76",
+        "name": "samsung galaxy m12 128gb"
+    },
+    {
+        "spec_score": "73",
+        "name": "samsung galaxy m11"
+    },
+    {
+        "spec_score": "75",
+        "name": "samsung galaxy m12"
+    },
+    {
+        "spec_score": "73",
+        "name": "samsung galaxy m13 5g 128gb"
+    },
+    {
+        "spec_score": "72",
+        "name": "samsung galaxy m13 5g"
+    },
+    {
+        "spec_score": "74",
+        "name": "samsung galaxy m13"
+    },
+    {
+        "spec_score": "77",
+        "name": "samsung galaxy m14 4g 128gb"
+    },
+    {
+        "spec_score": "79",
+        "name": "samsung galaxy m14 6gb ram"
+    },
+    {
+        "spec_score": "77",
+        "name": "samsung galaxy m14 4g"
+    },
+    {
+        "spec_score": "78",
+        "name": "samsung galaxy m14"
+    },
+    {
+        "spec_score": "78",
+        "name": "samsung galaxy m15 6gb ram"
+    },
+    {
+        "spec_score": "78",
+        "name": "samsung galaxy m15"
+    },
+    {
+        "spec_score": "79",
+        "name": "samsung galaxy m15 prime edition 6gb ram"
+    },
+    {
+        "spec_score": "78",
+        "name": "samsung galaxy m16 6gb ram"
+    },
+    {
+        "spec_score": "80",
+        "name": "samsung galaxy m15 prime edition 8gb ram"
+    },
+    {
+        "spec_score": "79",
+        "name": "samsung galaxy m15 prime edition"
+    },
+    {
+        "spec_score": "78",
+        "name": "samsung galaxy m16 8gb ram"
+    },
+    {
+        "spec_score": "77",
+        "name": "samsung galaxy m16"
+    },
+    {
+        "spec_score": "81",
+        "name": "samsung galaxy m17 8gb ram"
+    },
+    {
+        "spec_score": "80",
+        "name": "samsung galaxy m17"
+    },
+    {
+        "spec_score": "81",
+        "name": "samsung galaxy m17 6gb ram"
+    },
+    {
+        "spec_score": "77",
+        "name": "samsung galaxy m21 2021 128gb"
+    },
+    {
+        "spec_score": "77",
+        "name": "samsung galaxy m21 2021"
+    },
+    {
+        "spec_score": "76",
+        "name": "samsung galaxy m21"
+    },
+    {
+        "spec_score": "75",
+        "name": "samsung galaxy m30"
+    },
+    {
+        "spec_score": "77",
+        "name": "samsung galaxy m30s 128gb"
+    },
+    {
+        "spec_score": "77",
+        "name": "samsung galaxy m30s"
+    },
+    {
+        "spec_score": "77",
+        "name": "samsung galaxy m30s 4gb ram"
+    },
+    {
+        "spec_score": "79",
+        "name": "samsung galaxy m31 8gb ram"
+    },
+    {
+        "spec_score": "79",
+        "name": "samsung galaxy m31"
+    },
+    {
+        "spec_score": "79",
+        "name": "samsung galaxy m31 128gb"
+    },
+    {
+        "spec_score": "78",
+        "name": "samsung galaxy m31 prime"
+    },
+    {
+        "spec_score": "79",
+        "name": "samsung galaxy m31s"
+    },
+    {
+        "spec_score": "78",
+        "name": "samsung galaxy m32 5g 8gb ram"
+    },
+    {
+        "spec_score": "77",
+        "name": "samsung galaxy m32 128gb"
+    },
+    {
+        "spec_score": "78",
+        "name": "samsung galaxy m32 5g"
+    },
+    {
+        "spec_score": "77",
+        "name": "samsung galaxy m32"
+    },
+    {
+        "spec_score": "77",
+        "name": "samsung galaxy m32 prime edition 128gb"
+    },
+    {
+        "spec_score": "79",
+        "name": "samsung galaxy m33 5g"
+    },
+    {
+        "spec_score": "80",
+        "name": "samsung galaxy m33 5g 8gb ram"
+    },
+    {
+        "spec_score": "82",
+        "name": "samsung galaxy m34 256gb"
+    },
+    {
+        "spec_score": "82",
+        "name": "samsung galaxy m34 8gb ram"
+    },
+    {
+        "spec_score": "81",
+        "name": "samsung galaxy m34"
+    },
+    {
+        "spec_score": "84",
+        "name": "samsung galaxy m35 8gb ram"
+    },
+    {
+        "spec_score": "84",
+        "name": "samsung galaxy m35 256gb"
+    },
+    {
+        "spec_score": "84",
+        "name": "samsung galaxy m36 256gb"
+    },
+    {
+        "spec_score": "84",
+        "name": "samsung galaxy m35"
+    },
+    {
+        "spec_score": "84",
+        "name": "samsung galaxy m36 8gb ram"
+    },
+    {
+        "spec_score": "83",
+        "name": "samsung galaxy m36"
+    },
+    {
+        "spec_score": "76",
+        "name": "samsung galaxy m40"
+    },
+    {
+        "spec_score": "80",
+        "name": "samsung galaxy m42 5g 8gb ram"
+    },
+    {
+        "spec_score": "80",
+        "name": "samsung galaxy m51 8gb ram"
+    },
+    {
+        "spec_score": "80",
+        "name": "samsung galaxy m42 5g"
+    },
+    {
+        "spec_score": "80",
+        "name": "samsung galaxy m51"
+    },
+    {
+        "spec_score": "83",
+        "name": "samsung galaxy m52 5g 8gb ram"
+    },
+    {
+        "spec_score": "83",
+        "name": "samsung galaxy m52 5g"
+    },
+    {
+        "spec_score": "82",
+        "name": "samsung galaxy m53 5g 8gb ram"
+    },
+    {
+        "spec_score": "82",
+        "name": "samsung galaxy m53 5g"
+    },
+    {
+        "spec_score": "84",
+        "name": "samsung galaxy m55 5g 12gb ram"
+    },
+    {
+        "spec_score": "84",
+        "name": "samsung galaxy m55 5g 256gb"
+    },
+    {
+        "spec_score": "84",
+        "name": "samsung galaxy m55 5g"
+    },
+    {
+        "spec_score": "84",
+        "name": "samsung galaxy m55s 256gb"
+    },
+    {
+        "spec_score": "84",
+        "name": "samsung galaxy m55s"
+    },
+    {
+        "spec_score": "85",
+        "name": "samsung galaxy m56 256gb"
+    },
+    {
+        "spec_score": "85",
+        "name": "samsung galaxy m56"
+    },
+    {
+        "spec_score": "84",
+        "name": "samsung galaxy note 10 pro"
+    },
+    {
+        "spec_score": "86",
+        "name": "samsung galaxy note 20"
+    },
+    {
+        "spec_score": "71",
+        "name": "samsung galaxy note 3"
+    },
+    {
+        "spec_score": "86",
+        "name": "samsung galaxy note 20 ultra 5g"
+    },
+    {
+        "spec_score": "72",
+        "name": "samsung galaxy on max"
+    },
+    {
+        "spec_score": "80",
+        "name": "samsung galaxy note 8"
+    },
+    {
+        "spec_score": "71",
+        "name": "samsung galaxy on nxt 16gb"
+    },
+    {
+        "spec_score": "71",
+        "name": "samsung galaxy on nxt 64gb"
+    },
+    {
+        "spec_score": "84",
+        "name": "samsung galaxy s10 lite"
+    },
+    {
+        "spec_score": "73",
+        "name": "samsung galaxy on6"
+    },
+    {
+        "spec_score": "83",
+        "name": "samsung galaxy s10 512gb"
+    },
+    {
+        "spec_score": "65",
+        "name": "samsung galaxy on7"
+    },
+    {
+        "spec_score": "83",
+        "name": "samsung galaxy s10"
+    },
+    {
+        "spec_score": "85",
+        "name": "samsung galaxy s20 fe 5g"
+    },
+    {
+        "spec_score": "86",
+        "name": "samsung galaxy s20 plus"
+    },
+    {
+        "spec_score": "87",
+        "name": "samsung galaxy s21 fe 2023"
+    },
+    {
+        "spec_score": "85",
+        "name": "samsung galaxy s20 fe"
+    },
+    {
+        "spec_score": "88",
+        "name": "samsung galaxy s20 ultra"
+    },
+    {
+        "spec_score": "86",
+        "name": "samsung galaxy s21 fe 256gb"
+    },
+    {
+        "spec_score": "86",
+        "name": "samsung galaxy s21 fe"
+    },
+    {
+        "spec_score": "90",
+        "name": "samsung galaxy s21 ultra"
+    },
+    {
+        "spec_score": "87",
+        "name": "samsung galaxy s22 256gb"
+    },
+    {
+        "spec_score": "87",
+        "name": "samsung galaxy s21 plus"
+    },
+    {
+        "spec_score": "88",
+        "name": "samsung galaxy s22 plus"
+    },
+    {
+        "spec_score": "88",
+        "name": "samsung galaxy s22 plus 256gb"
+    },
+    {
+        "spec_score": "87",
+        "name": "samsung galaxy s22"
+    },
+    {
+        "spec_score": "90",
+        "name": "samsung galaxy s22 ultra 512gb"
+    },
+    {
+        "spec_score": "90",
+        "name": "samsung galaxy s22 ultra 1tb"
+    },
+    {
+        "spec_score": "90",
+        "name": "samsung galaxy s22 ultra"
+    },
+    {
+        "spec_score": "90",
+        "name": "samsung galaxy s23 5g"
+    },
+    {
+        "spec_score": "90",
+        "name": "samsung galaxy s23 5g 256gb"
+    },
+    {
+        "spec_score": "88",
+        "name": "samsung galaxy s23 fe 5g 256gb"
+    },
+    {
+        "spec_score": "90",
+        "name": "samsung galaxy s23 plus 5g 512gb"
+    },
+    {
+        "spec_score": "88",
+        "name": "samsung galaxy s23 fe 5g"
+    },
+    {
+        "spec_score": "90",
+        "name": "samsung galaxy s23 plus 5g"
+    },
+    {
+        "spec_score": "92",
+        "name": "samsung galaxy s23 ultra 5g 1tb"
+    },
+    {
+        "spec_score": "92",
+        "name": "samsung galaxy s23 ultra 5g 512gb"
+    },
+    {
+        "spec_score": "92",
+        "name": "samsung galaxy s23 ultra 5g"
+    },
+    {
+        "spec_score": "92",
+        "name": "samsung galaxy s24 5g"
+    },
+    {
+        "spec_score": "92",
+        "name": "samsung galaxy s24 5g 128gb"
+    },
+    {
+        "spec_score": "92",
+        "name": "samsung galaxy s24 5g snapdragon edition"
+    },
+    {
+        "spec_score": "92",
+        "name": "samsung galaxy s24 5g snapdragon edition 256gb"
+    },
+    {
+        "spec_score": "91",
+        "name": "samsung galaxy s24 fe"
+    },
+    {
+        "spec_score": "91",
+        "name": "samsung galaxy s24 fe 256gb"
+    },
+    {
+        "spec_score": "93",
+        "name": "samsung galaxy s24 plus 5g 512gb"
+    },
+    {
+        "spec_score": "93",
+        "name": "samsung galaxy s24 plus 5g"
+    },
+    {
+        "spec_score": "94",
+        "name": "samsung galaxy s24 ultra 1tb"
+    },
+    {
+        "spec_score": "94",
+        "name": "samsung galaxy s24 ultra 512gb"
+    },
+    {
+        "spec_score": "94",
+        "name": "samsung galaxy s24 ultra"
+    },
+    {
+        "spec_score": "96",
+        "name": "samsung galaxy s25 128gb"
+    },
+    {
+        "spec_score": "96",
+        "name": "samsung galaxy s25 512gb"
+    },
+    {
+        "spec_score": "95",
+        "name": "samsung galaxy s25 edge 512gb"
+    },
+    {
+        "spec_score": "92",
+        "name": "samsung galaxy s25 fe 256gb"
+    },
+    {
+        "spec_score": "92",
+        "name": "samsung galaxy s25 fe 512gb"
+    },
+    {
+        "spec_score": "94",
+        "name": "samsung galaxy s25 edge"
+    },
+    {
+        "spec_score": "92",
+        "name": "samsung galaxy s25 fe"
+    },
+    {
+        "spec_score": "96",
+        "name": "samsung galaxy s25 plus 512gb"
+    },
+    {
+        "spec_score": "96",
+        "name": "samsung galaxy s25 plus"
+    },
+    {
+        "spec_score": "98",
+        "name": "samsung galaxy s25 ultra 1tb"
+    },
+    {
+        "spec_score": "96",
+        "name": "samsung galaxy s25"
+    },
+    {
+        "spec_score": "98",
+        "name": "samsung galaxy s25 ultra 512gb"
+    },
+    {
+        "spec_score": "98",
+        "name": "samsung galaxy s25 ultra"
+    },
+    {
+        "spec_score": "97",
+        "name": "samsung galaxy s26 plus"
+    },
+    {
+        "spec_score": "99",
+        "name": "samsung galaxy s26 ultra"
+    },
+    {
+        "spec_score": "97",
+        "name": "samsung galaxy s26"
+    },
+    {
+        "spec_score": "79",
+        "name": "samsung galaxy s8 plus"
+    },
+    {
+        "spec_score": "78",
+        "name": "samsung galaxy s7"
+    },
+    {
+        "spec_score": "80",
+        "name": "samsung galaxy s8"
+    },
+    {
+        "spec_score": "82",
+        "name": "samsung galaxy s9 plus"
+    },
+    {
+        "spec_score": "75",
+        "name": "samsung galaxy s9"
+    },
+    {
+        "spec_score": "78",
+        "name": "samsung galaxy xcover 7"
+    },
+    {
+        "spec_score": "83",
+        "name": "samsung galaxy z flip 3 256gb"
+    },
+    {
+        "spec_score": "87",
+        "name": "samsung galaxy z flip 4 5g 256gb"
+    },
+    {
+        "spec_score": "83",
+        "name": "samsung galaxy z flip 3"
+    },
+    {
+        "spec_score": "87",
+        "name": "samsung galaxy z flip 4 5g bespoke edition"
+    },
+    {
+        "spec_score": "87",
+        "name": "samsung galaxy z flip 4 5g"
+    },
+    {
+        "spec_score": "88",
+        "name": "samsung galaxy z flip 5 512gb"
+    },
+    {
+        "spec_score": "88",
+        "name": "samsung galaxy z flip 5"
+    },
+    {
+        "spec_score": "91",
+        "name": "samsung galaxy z flip 6 5g 512gb"
+    },
+    {
+        "spec_score": "91",
+        "name": "samsung galaxy z flip 6 5g"
+    },
+    {
+        "spec_score": "91",
+        "name": "samsung galaxy z flip 7 512gb"
+    },
+    {
+        "spec_score": "91",
+        "name": "samsung galaxy z flip 7 fe 256gb"
+    },
+    {
+        "spec_score": "91",
+        "name": "samsung galaxy z flip 7 fe"
+    },
+    {
+        "spec_score": "86",
+        "name": "samsung galaxy z fold 3"
+    },
+    {
+        "spec_score": "93",
+        "name": "samsung galaxy z flip 7"
+    },
+    {
+        "spec_score": "89",
+        "name": "samsung galaxy z fold 4 5g 512gb"
+    },
+    {
+        "spec_score": "89",
+        "name": "samsung galaxy z fold 4 5g"
+    },
+    {
+        "spec_score": "91",
+        "name": "samsung galaxy z fold 5 1tb"
+    },
+    {
+        "spec_score": "91",
+        "name": "samsung galaxy z fold 5 512gb"
+    },
+    {
+        "spec_score": "97",
+        "name": "samsung galaxy z fold 7 1tb 16gb"
+    },
+    {
+        "spec_score": "91",
+        "name": "samsung galaxy z fold 5"
+    },
+    {
+        "spec_score": "93",
+        "name": "samsung galaxy z fold 6 5g 512gb"
+    },
+    {
+        "spec_score": "97",
+        "name": "samsung galaxy z fold 7 512gb"
+    },
+    {
+        "spec_score": "93",
+        "name": "samsung galaxy z fold 6 5g"
+    },
+    {
+        "spec_score": "97",
+        "name": "samsung galaxy z fold 7"
+    },
+    {
+        "spec_score": "11",
+        "name": "samsung galaxy z trifold"
+    },
+    {
+        "spec_score": "89",
+        "name": "samsung guru music 2"
+    },
+    {
+        "spec_score": "89",
+        "name": "samsung guru plus b110e"
+    },
+    {
+        "spec_score": "89",
+        "name": "samsung metro b313"
+    },
+    {
+        "spec_score": "65",
+        "name": "samsung z2"
+    }
+]

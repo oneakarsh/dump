@@ -1,0 +1,746 @@
+[
+    {
+        "spec_score": "89",
+        "name": "apple iphone 17e"
+    },
+    {
+        "spec_score": "89",
+        "name": "infinix gt 50 pro"
+    },
+    {
+        "spec_score": "96",
+        "name": "iqoo 15r"
+    },
+    {
+        "spec_score": "89",
+        "name": "lava bold n2"
+    },
+    {
+        "spec_score": "85",
+        "name": "moto g67 power"
+    },
+    {
+        "spec_score": "68",
+        "name": "lava yuva star 3"
+    },
+    {
+        "spec_score": "90",
+        "name": "motorola edge 60 pro"
+    },
+    {
+        "spec_score": "89",
+        "name": "motorola edge 70"
+    },
+    {
+        "spec_score": "98",
+        "name": "oneplus 15"
+    },
+    {
+        "spec_score": "95",
+        "name": "oneplus 15r"
+    },
+    {
+        "spec_score": "90",
+        "name": "oneplus nord 5"
+    },
+    {
+        "spec_score": "97",
+        "name": "motorola signature"
+    },
+    {
+        "spec_score": "87",
+        "name": "oneplus nord ce 5 5g"
+    },
+    {
+        "spec_score": "73",
+        "name": "oppo a16"
+    },
+    {
+        "spec_score": "73",
+        "name": "oppo a15s"
+    },
+    {
+        "spec_score": "72",
+        "name": "oppo a16e 64gb"
+    },
+    {
+        "spec_score": "72",
+        "name": "oppo a16e"
+    },
+    {
+        "spec_score": "69",
+        "name": "oppo a17"
+    },
+    {
+        "spec_score": "68",
+        "name": "oppo a17k"
+    },
+    {
+        "spec_score": "74",
+        "name": "oppo a18 128gb"
+    },
+    {
+        "spec_score": "74",
+        "name": "oppo a18"
+    },
+    {
+        "spec_score": "77",
+        "name": "oppo a3 5g"
+    },
+    {
+        "spec_score": "78",
+        "name": "oppo a3 pro"
+    },
+    {
+        "spec_score": "78",
+        "name": "oppo a3 pro 256gb"
+    },
+    {
+        "spec_score": "73",
+        "name": "oppo a31 2020 128gb"
+    },
+    {
+        "spec_score": "73",
+        "name": "oppo a31 2020"
+    },
+    {
+        "spec_score": "76",
+        "name": "oppo a3x 128gb"
+    },
+    {
+        "spec_score": "75",
+        "name": "oppo a38"
+    },
+    {
+        "spec_score": "78",
+        "name": "oppo a3x 4g"
+    },
+    {
+        "spec_score": "76",
+        "name": "oppo a3x"
+    },
+    {
+        "spec_score": "75",
+        "name": "oppo a5 2020"
+    },
+    {
+        "spec_score": "78",
+        "name": "oppo a5 5g"
+    },
+    {
+        "spec_score": "78",
+        "name": "oppo a5 5g 8gb ram"
+    },
+    {
+        "spec_score": "78",
+        "name": "oppo a5 pro 256gb"
+    },
+    {
+        "spec_score": "78",
+        "name": "oppo a5 pro"
+    },
+    {
+        "spec_score": "75",
+        "name": "oppo a53s 5g"
+    },
+    {
+        "spec_score": "69",
+        "name": "oppo a55 4g 4gb ram"
+    },
+    {
+        "spec_score": "69",
+        "name": "oppo a57 2022"
+    },
+    {
+        "spec_score": "76",
+        "name": "oppo a58 4g"
+    },
+    {
+        "spec_score": "79",
+        "name": "oppo a59 5g 6gb ram"
+    },
+    {
+        "spec_score": "79",
+        "name": "oppo a59 5g"
+    },
+    {
+        "spec_score": "89",
+        "name": "oppo a5i"
+    },
+    {
+        "spec_score": "74",
+        "name": "oppo a5x 4g"
+    },
+    {
+        "spec_score": "81",
+        "name": "oppo a5x 4g 128gb"
+    },
+    {
+        "spec_score": "77",
+        "name": "oppo a5x 64gb"
+    },
+    {
+        "spec_score": "77",
+        "name": "oppo a5x 6gb ram"
+    },
+    {
+        "spec_score": "77",
+        "name": "oppo a5x"
+    },
+    {
+        "spec_score": "79",
+        "name": "oppo a6 256gb"
+    },
+    {
+        "spec_score": "79",
+        "name": "oppo a6 6gb ram"
+    },
+    {
+        "spec_score": "83",
+        "name": "oppo a6 max"
+    },
+    {
+        "spec_score": "81",
+        "name": "oppo a6 pro 256gb"
+    },
+    {
+        "spec_score": "80",
+        "name": "oppo a6 pro 4g"
+    },
+    {
+        "spec_score": "79",
+        "name": "oppo a6"
+    },
+    {
+        "spec_score": "81",
+        "name": "oppo a6 pro"
+    },
+    {
+        "spec_score": "75",
+        "name": "oppo a6c 4g"
+    },
+    {
+        "spec_score": "76",
+        "name": "oppo a6s 4g"
+    },
+    {
+        "spec_score": "78",
+        "name": "oppo a6i"
+    },
+    {
+        "spec_score": "78",
+        "name": "oppo a6s"
+    },
+    {
+        "spec_score": "74",
+        "name": "oppo a6t 4g"
+    },
+    {
+        "spec_score": "78",
+        "name": "oppo a6t"
+    },
+    {
+        "spec_score": "77",
+        "name": "oppo a6v"
+    },
+    {
+        "spec_score": "76",
+        "name": "oppo a6t pro"
+    },
+    {
+        "spec_score": "76",
+        "name": "oppo a6x 128gb 6gb ram"
+    },
+    {
+        "spec_score": "76",
+        "name": "oppo a6x 128gb"
+    },
+    {
+        "spec_score": "74",
+        "name": "oppo a6x 4g"
+    },
+    {
+        "spec_score": "76",
+        "name": "oppo a6x"
+    },
+    {
+        "spec_score": "68",
+        "name": "oppo a77 2022 128gb"
+    },
+    {
+        "spec_score": "78",
+        "name": "oppo a74 5g"
+    },
+    {
+        "spec_score": "68",
+        "name": "oppo a77 2022"
+    },
+    {
+        "spec_score": "78",
+        "name": "oppo a78 4g"
+    },
+    {
+        "spec_score": "77",
+        "name": "oppo a78"
+    },
+    {
+        "spec_score": "78",
+        "name": "oppo a79 5g"
+    },
+    {
+        "spec_score": "71",
+        "name": "oppo a83 2018 16gb 2gb ram"
+    },
+    {
+        "spec_score": "71",
+        "name": "oppo a9 2020 4gb ram"
+    },
+    {
+        "spec_score": "75",
+        "name": "oppo a9"
+    },
+    {
+        "spec_score": "78",
+        "name": "oppo a96 4g"
+    },
+    {
+        "spec_score": "77",
+        "name": "oppo f19"
+    },
+    {
+        "spec_score": "79",
+        "name": "oppo f19 pro plus"
+    },
+    {
+        "spec_score": "78",
+        "name": "oppo f19 pro"
+    },
+    {
+        "spec_score": "77",
+        "name": "oppo f19s"
+    },
+    {
+        "spec_score": "79",
+        "name": "oppo f21 pro 5g"
+    },
+    {
+        "spec_score": "79",
+        "name": "oppo f21s pro 5g"
+    },
+    {
+        "spec_score": "79",
+        "name": "oppo f21 pro"
+    },
+    {
+        "spec_score": "78",
+        "name": "oppo f21s pro"
+    },
+    {
+        "spec_score": "79",
+        "name": "oppo f23"
+    },
+    {
+        "spec_score": "82",
+        "name": "oppo f25 pro"
+    },
+    {
+        "spec_score": "82",
+        "name": "oppo f25 pro 256gb"
+    },
+    {
+        "spec_score": "80",
+        "name": "oppo f27 256gb"
+    },
+    {
+        "spec_score": "80",
+        "name": "oppo f27"
+    },
+    {
+        "spec_score": "81",
+        "name": "oppo f27 pro plus"
+    },
+    {
+        "spec_score": "81",
+        "name": "oppo f27 pro plus 256gb"
+    },
+    {
+        "spec_score": "83",
+        "name": "oppo f29 256gb"
+    },
+    {
+        "spec_score": "83",
+        "name": "oppo f29"
+    },
+    {
+        "spec_score": "84",
+        "name": "oppo f29 pro 12gb ram"
+    },
+    {
+        "spec_score": "84",
+        "name": "oppo f29 pro 256gb"
+    },
+    {
+        "spec_score": "84",
+        "name": "oppo f29 pro"
+    },
+    {
+        "spec_score": "70",
+        "name": "oppo f3"
+    },
+    {
+        "spec_score": "81",
+        "name": "oppo f31 256gb"
+    },
+    {
+        "spec_score": "81",
+        "name": "oppo f31"
+    },
+    {
+        "spec_score": "86",
+        "name": "oppo f31 pro 12gb"
+    },
+    {
+        "spec_score": "86",
+        "name": "oppo f31 pro 256gb"
+    },
+    {
+        "spec_score": "84",
+        "name": "oppo f31 pro plus 12gb"
+    },
+    {
+        "spec_score": "86",
+        "name": "oppo f31 pro"
+    },
+    {
+        "spec_score": "84",
+        "name": "oppo f31 pro plus"
+    },
+    {
+        "spec_score": "76",
+        "name": "oppo f7 128gb"
+    },
+    {
+        "spec_score": "76",
+        "name": "oppo f7"
+    },
+    {
+        "spec_score": "84",
+        "name": "oppo find n2 flip"
+    },
+    {
+        "spec_score": "88",
+        "name": "oppo find n3 flip"
+    },
+    {
+        "spec_score": "95",
+        "name": "oppo find x8 512gb"
+    },
+    {
+        "spec_score": "95",
+        "name": "oppo find x8"
+    },
+    {
+        "spec_score": "96",
+        "name": "oppo find x8 pro"
+    },
+    {
+        "spec_score": "96",
+        "name": "oppo find x9 512gb 16gb ram"
+    },
+    {
+        "spec_score": "95",
+        "name": "oppo find x9"
+    },
+    {
+        "spec_score": "97",
+        "name": "oppo find x9 pro"
+    },
+    {
+        "spec_score": "78",
+        "name": "oppo k12x 256gb"
+    },
+    {
+        "spec_score": "77",
+        "name": "oppo k12x"
+    },
+    {
+        "spec_score": "82",
+        "name": "oppo k13 256gb"
+    },
+    {
+        "spec_score": "83",
+        "name": "oppo k13"
+    },
+    {
+        "spec_score": "88",
+        "name": "oppo k13 turbo 256gb"
+    },
+    {
+        "spec_score": "88",
+        "name": "oppo k13 turbo"
+    },
+    {
+        "spec_score": "90",
+        "name": "oppo k13 turbo pro 12gb"
+    },
+    {
+        "spec_score": "89",
+        "name": "oppo k13s"
+    },
+    {
+        "spec_score": "77",
+        "name": "oppo k13x 6gb ram"
+    },
+    {
+        "spec_score": "90",
+        "name": "oppo k13 turbo pro"
+    },
+    {
+        "spec_score": "77",
+        "name": "oppo k13x 8gb ram"
+    },
+    {
+        "spec_score": "77",
+        "name": "oppo k13x"
+    },
+    {
+        "spec_score": "76",
+        "name": "oppo k14x 6gb ram"
+    },
+    {
+        "spec_score": "81",
+        "name": "oppo k14x"
+    },
+    {
+        "spec_score": "85",
+        "name": "oppo reno 15 fs"
+    },
+    {
+        "spec_score": "73",
+        "name": "oppo reno 2z"
+    },
+    {
+        "spec_score": "83",
+        "name": "oppo reno 5 pro"
+    },
+    {
+        "spec_score": "81",
+        "name": "oppo reno 6"
+    },
+    {
+        "spec_score": "83",
+        "name": "oppo reno 6 pro 5g"
+    },
+    {
+        "spec_score": "84",
+        "name": "oppo reno10"
+    },
+    {
+        "spec_score": "87",
+        "name": "oppo reno10 pro plus"
+    },
+    {
+        "spec_score": "85",
+        "name": "oppo reno10 pro"
+    },
+    {
+        "spec_score": "84",
+        "name": "oppo reno11 256gb"
+    },
+    {
+        "spec_score": "84",
+        "name": "oppo reno11"
+    },
+    {
+        "spec_score": "86",
+        "name": "oppo reno11 pro"
+    },
+    {
+        "spec_score": "86",
+        "name": "oppo reno12"
+    },
+    {
+        "spec_score": "85",
+        "name": "oppo reno12 pro 512gb"
+    },
+    {
+        "spec_score": "85",
+        "name": "oppo reno12 pro"
+    },
+    {
+        "spec_score": "88",
+        "name": "oppo reno13 256gb"
+    },
+    {
+        "spec_score": "85",
+        "name": "oppo reno12 pro manish malhotra limited edition"
+    },
+    {
+        "spec_score": "88",
+        "name": "oppo reno13 512gb"
+    },
+    {
+        "spec_score": "88",
+        "name": "oppo reno13"
+    },
+    {
+        "spec_score": "89",
+        "name": "oppo reno13 pro 512gb"
+    },
+    {
+        "spec_score": "89",
+        "name": "oppo reno13 pro"
+    },
+    {
+        "spec_score": "88",
+        "name": "oppo reno14 diwali edition"
+    },
+    {
+        "spec_score": "89",
+        "name": "oppo reno14 512gb"
+    },
+    {
+        "spec_score": "84",
+        "name": "oppo reno14 f"
+    },
+    {
+        "spec_score": "89",
+        "name": "oppo reno14 12gb ram"
+    },
+    {
+        "spec_score": "88",
+        "name": "oppo reno14"
+    },
+    {
+        "spec_score": "92",
+        "name": "oppo reno14 pro 512gb"
+    },
+    {
+        "spec_score": "91",
+        "name": "oppo reno14 pro"
+    },
+    {
+        "spec_score": "89",
+        "name": "oppo reno15 12gb ram"
+    },
+    {
+        "spec_score": "88",
+        "name": "oppo reno15 512gb 12gb ram"
+    },
+    {
+        "spec_score": "86",
+        "name": "oppo reno15 c 12gb ram"
+    },
+    {
+        "spec_score": "85",
+        "name": "oppo reno15 c"
+    },
+    {
+        "spec_score": "89",
+        "name": "oppo reno15"
+    },
+    {
+        "spec_score": "93",
+        "name": "oppo reno15 pro max"
+    },
+    {
+        "spec_score": "94",
+        "name": "oppo reno15 pro 512gb"
+    },
+    {
+        "spec_score": "93",
+        "name": "oppo reno15 pro mini"
+    },
+    {
+        "spec_score": "94",
+        "name": "oppo reno15 pro mini 512gb"
+    },
+    {
+        "spec_score": "94",
+        "name": "oppo reno15 pro"
+    },
+    {
+        "spec_score": "85",
+        "name": "oppo reno8 pro"
+    },
+    {
+        "spec_score": "81",
+        "name": "poco m8"
+    },
+    {
+        "spec_score": "89",
+        "name": "realme 16 pro plus"
+    },
+    {
+        "spec_score": "81",
+        "name": "oppo reno8 t"
+    },
+    {
+        "spec_score": "86",
+        "name": "realme 16 pro"
+    },
+    {
+        "spec_score": "73",
+        "name": "realme p4 lite 4g"
+    },
+    {
+        "spec_score": "84",
+        "name": "realme p4"
+    },
+    {
+        "spec_score": "86",
+        "name": "realme p4 power"
+    },
+    {
+        "spec_score": "76",
+        "name": "samsung galaxy f70e"
+    },
+    {
+        "spec_score": "99",
+        "name": "samsung galaxy s26 ultra"
+    },
+    {
+        "spec_score": "81",
+        "name": "realme p4x"
+    },
+    {
+        "spec_score": "81",
+        "name": "vivo t4x"
+    },
+    {
+        "spec_score": "86",
+        "name": "vivo t4 pro"
+    },
+    {
+        "spec_score": "88",
+        "name": "vivo v60"
+    },
+    {
+        "spec_score": "86",
+        "name": "vivo v60e"
+    },
+    {
+        "spec_score": "90",
+        "name": "vivo v70 elite"
+    },
+    {
+        "spec_score": "89",
+        "name": "vivo v70 fe"
+    },
+    {
+        "spec_score": "89",
+        "name": "vivo v70"
+    },
+    {
+        "spec_score": "95",
+        "name": "vivo x200t"
+    },
+    {
+        "spec_score": "85",
+        "name": "xiaomi redmi note 15 pro"
+    },
+    {
+        "spec_score": "85",
+        "name": "xiaomi redmi note 15"
+    }
+]

@@ -1,0 +1,1057 @@
+[{
+  "_id": {
+    "$oid": "69b66bf36b3adde78ac86cef"
+  },
+  "name": "Blue Lagoon Resort",
+  "description": "An exclusive overwater villa resort nestled in the pristine turquoise waters of the Maldives. Enjoy private infinity pools, world-class diving, and sunset dining on the ocean.",
+  "location": "Maldives",
+  "latitude": 4.1755,
+  "longitude": 73.5093,
+  "pricePerNight": 850,
+  "amenities": [
+    "Infinity Pool",
+    "Private Beach",
+    "Spa",
+    "Diving Center",
+    "Water Sports",
+    "Fine Dining",
+    "Butler Service"
+  ],
+  "maxGuests": 4,
+  "address": "123 Lagoon Way, North Malé Atoll",
+  "area": "North Malé Atoll",
+  "contactNumber": "+960-332-1100",
+  "rooms": 24,
+  "rating": 4.9,
+  "image": "https://images.unsplash.com/photo-1540541338287-41700207dee6",
+  "owner": {
+    "$oid": "69b66bf26b3adde78ac86ce9"
+  },
+  "managers": [
+    {
+      "$oid": "69b66bf26b3adde78ac86cec"
+    }
+  ],
+  "isActive": true,
+  "isAvailable": true,
+  "availableRooms": 24,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-03-15T08:21:07.008Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-22T16:20:29.821Z"
+  },
+  "status": "approved"
+},
+{
+  "_id": {
+    "$oid": "69b66bf36b3adde78ac86cf0"
+  },
+  "name": "Alpine Summit Retreat",
+  "description": "A charming luxury chalet resort perched high in the Swiss Alps with breathtaking panoramic views of the Matterhorn. Perfect for skiing in winter and hiking in summer.",
+  "location": "Switzerland",
+  "latitude": 46.0207,
+  "longitude": 7.7491,
+  "pricePerNight": 620,
+  "amenities": [
+    "Ski-in/Ski-out",
+    "Fireplace Lounge",
+    "Sauna",
+    "Mountain Biking",
+    "Fondue Restaurant",
+    "Heated Pool"
+  ],
+  "maxGuests": 6,
+  "address": "456 Alpine Road, Zermatt",
+  "area": "Zermatt",
+  "contactNumber": "+41-27-966-0000",
+  "rooms": 18,
+  "rating": 4.7,
+  "image": "https://images.unsplash.com/photo-1571896349842-33c89424de2d",
+  "owner": {
+    "$oid": "69b66bf26b3adde78ac86ce9"
+  },
+  "managers": [
+    {
+      "$oid": "69b66bf26b3adde78ac86cec"
+    }
+  ],
+  "isActive": true,
+  "isAvailable": true,
+  "availableRooms": 18,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-03-15T08:21:07.009Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-22T16:20:29.821Z"
+  },
+  "status": "approved"
+},
+{
+  "_id": {
+    "$oid": "69b66bf36b3adde78ac86cf2"
+  },
+  "name": "Santorini Cliff Hotel",
+  "description": "A stunning whitewashed boutique hotel carved into the volcanic cliffs of Oia, offering iconic caldera views, cave-style suites, and legendary Aegean sunsets from your private terrace.",
+  "location": "Bengaluru, India",
+  "latitude": 36.4618,
+  "longitude": 25.3753,
+  "pricePerNight": 550,
+  "amenities": [
+    "Caldera View",
+    "Cave Suites",
+    "Rooftop Jacuzzi",
+    "Wine Tasting",
+    "Sunset Lounge",
+    "Concierge"
+  ],
+  "maxGuests": 2,
+  "address": "12 Caldera View Street, Oia",
+  "area": "Oia",
+  "contactNumber": "+30-228-607-1234",
+  "rooms": 12,
+  "rating": 4.9,
+  "image": "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff",
+  "owner": {
+    "$oid": "69b66bf26b3adde78ac86ce9"
+  },
+  "managers": [
+    {
+      "$oid": "69b66bf26b3adde78ac86cec"
+    }
+  ],
+  "isActive": true,
+  "isAvailable": true,
+  "availableRooms": 12,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-03-15T08:21:07.009Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-22T16:20:29.821Z"
+  },
+  "status": "approved",
+  "stay_type": "Day Out,Full Night",
+  "events": [
+    "Haldi",
+    "Marriage",
+    "Birthday",
+    "Party"
+  ],
+  "property_type": "Resorts"
+},
+{
+  "_id": {
+    "$oid": "69b66bf36b3adde78ac86cf3"
+  },
+  "name": "Costa Rica Eco Lodge",
+  "description": "An award-winning eco-luxury lodge surrounded by pristine rainforest canopy near Arenal Volcano. Encounter exotic wildlife, soak in natural hot springs, and zip-line through the treetops.",
+  "location": "Costa Rica",
+  "latitude": 10.4679,
+  "longitude": -84.6427,
+  "pricePerNight": 280,
+  "amenities": [
+    "Hot Springs",
+    "Zip-lining",
+    "Wildlife Tours",
+    "Rainforest Spa",
+    "Volcano Views",
+    "Organic Farm-to-Table"
+  ],
+  "maxGuests": 5,
+  "address": "789 Ruta Arenal, La Fortuna",
+  "area": "La Fortuna de San Carlos",
+  "contactNumber": "+506-2479-1234",
+  "rooms": 20,
+  "rating": 4.6,
+  "image": "https://images.unsplash.com/photo-1596394516093-501ba68a0ba6",
+  "owner": {
+    "$oid": "69b66bf26b3adde78ac86ce9"
+  },
+  "managers": [
+    {
+      "$oid": "69b66bf26b3adde78ac86cec"
+    }
+  ],
+  "isActive": true,
+  "isAvailable": true,
+  "availableRooms": 20,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-03-15T08:21:07.009Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-22T16:20:29.821Z"
+  },
+  "status": "approved"
+},
+{
+  "_id": {
+    "$oid": "69b66bf36b3adde78ac86cf4"
+  },
+  "name": "Kyoto Garden Ryokan",
+  "description": "An authentic Japanese ryokan experience in the heart of Kyoto's historic Higashiyama district. Tatami rooms, kaiseki cuisine, private onsen baths, and serene zen garden views.",
+  "location": "Kyoto, Japan",
+  "latitude": 35.0036,
+  "longitude": 135.7756,
+  "pricePerNight": 450,
+  "amenities": [
+    "Private Onsen",
+    "Zen Garden",
+    "Kaiseki Dining",
+    "Tea Ceremony",
+    "Kimono Rental",
+    "Temple Walking Tours"
+  ],
+  "maxGuests": 2,
+  "address": "34 Gion Shinbashi, Higashiyama-ku",
+  "area": "Higashiyama",
+  "contactNumber": "+81-75-561-0001",
+  "rooms": 10,
+  "rating": 4.8,
+  "image": "https://images.unsplash.com/photo-1528360983277-13d401cdc186",
+  "owner": {
+    "$oid": "69b66bf26b3adde78ac86ce9"
+  },
+  "managers": [
+    {
+      "$oid": "69b66bf26b3adde78ac86cec"
+    }
+  ],
+  "isActive": true,
+  "isAvailable": true,
+  "availableRooms": 10,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-03-15T08:21:07.009Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-22T16:20:29.821Z"
+  },
+  "guest_favorite": true,
+  "status": "approved"
+},
+{
+  "_id": {
+    "$oid": "69b66bf36b3adde78ac86cf5"
+  },
+  "name": "Dubai Oasis Palace",
+  "description": "An ultra-luxury desert palace resort offering Arabian opulence at its finest. Private beach, championship golf, gold-leaf spa treatments, and Michelin-starred rooftop dining with skyline views.",
+  "location": "Dubai, UAE",
+  "latitude": 25.1124,
+  "longitude": 55.139,
+  "pricePerNight": 1200,
+  "amenities": [
+    "Private Beach",
+    "Championship Golf",
+    "Gold Spa",
+    "Helipad",
+    "Underwater Restaurant",
+    "Luxury Yacht Charter"
+  ],
+  "maxGuests": 8,
+  "address": "1 Palm Jumeirah Crescent Road",
+  "area": "Palm Jumeirah",
+  "contactNumber": "+971-4-888-0000",
+  "rooms": 40,
+  "rating": 4.9,
+  "image": "https://images.unsplash.com/photo-1582719508461-905c673771fd",
+  "owner": {
+    "$oid": "69b66bf26b3adde78ac86ce9"
+  },
+  "managers": [
+    {
+      "$oid": "69b66bf26b3adde78ac86cec"
+    }
+  ],
+  "isActive": true,
+  "isAvailable": true,
+  "availableRooms": 40,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-03-15T08:21:07.010Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-22T16:20:29.821Z"
+  },
+  "status": "approved"
+},
+{
+  "_id": {
+    "$oid": "69b66bf36b3adde78ac86cf6"
+  },
+  "name": "Patagonia Wilderness Lodge",
+  "description": "A remote luxury lodge at the edge of Torres del Paine National Park. Floor-to-ceiling windows frame jagged peaks and glacial lakes while you warm up by the crackling fire better homestay.",
+  "location": "Patagonia, Chile",
+  "latitude": -51,
+  "longitude": -73,
+  "pricePerNight": 480,
+  "amenities": [
+    "Glacier Trekking",
+    "Horse Riding",
+    "Wildlife Safaris",
+    "Panoramic Windows",
+    "Fireplace Suites",
+    "Stargazing Deck"
+  ],
+  "maxGuests": 4,
+  "address": "Km 74 Ruta Y-290, Torres del Paine",
+  "area": "Torres del Paine",
+  "contactNumber": "+56-61-241-3000",
+  "rooms": 14,
+  "rating": 4.7,
+  "image": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa",
+  "owner": {
+    "$oid": "69b66bf26b3adde78ac86ce9"
+  },
+  "managers": [
+    {
+      "$oid": "69b66bf26b3adde78ac86cec"
+    }
+  ],
+  "isActive": true,
+  "isAvailable": true,
+  "availableRooms": 14,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-03-15T08:21:07.011Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-22T16:20:29.821Z"
+  },
+  "status": "approved"
+},
+{
+  "_id": {
+    "$oid": "69b66bf36b3adde78ac86cf7"
+  },
+  "name": "Amalfi Coast Villa",
+  "description": "A centuries-old cliffside villa transformed into a boutique resort overlooking the sparkling Mediterranean Sea. Lemon groves, hand-painted tiles, and authentic Italian cuisine define this romantic escape.",
+  "location": "Amalfi Coast, Italy",
+  "latitude": 40.6281,
+  "longitude": 14.485,
+  "pricePerNight": 700,
+  "amenities": [
+    "Sea View Terraces",
+    "Wine Cellar",
+    "Italian Cooking Classes",
+    "Boat Excursions",
+    "Lemon Garden",
+    "Cliffside Pool"
+  ],
+  "maxGuests": 3,
+  "address": "22 Via Positanesi d'America, Positano",
+  "area": "Positano",
+  "contactNumber": "+39-089-875-066",
+  "rooms": 16,
+  "rating": 4.8,
+  "image": "https://images.unsplash.com/photo-1455587734955-081b22074882",
+  "owner": {
+    "$oid": "69b66bf26b3adde78ac86ce9"
+  },
+  "managers": [
+    {
+      "$oid": "69b66bf26b3adde78ac86cec"
+    }
+  ],
+  "isActive": true,
+  "isAvailable": true,
+  "availableRooms": 16,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-03-15T08:21:07.011Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-22T16:20:29.821Z"
+  },
+  "status": "approved"
+},
+{
+  "_id": {
+    "$oid": "69b66bf36b3adde78ac86cf8"
+  },
+  "name": "Seychelles Pearl Resort",
+  "description": "A barefoot-luxury island resort on a private stretch of powdered-white beach in the Seychelles. Giant granite boulders, crystal-clear lagoons, and rare Aldabra tortoises make this a paradise unlike any other.",
+  "location": "Seychelles",
+  "latitude": -4.2985,
+  "longitude": 55.7341,
+  "pricePerNight": 920,
+  "amenities": [
+    "Private Beach",
+    "Snorkeling",
+    "Nature Reserve",
+    "Overwater Bar",
+    "Couples Spa",
+    "Island Hopping Tours"
+  ],
+  "maxGuests": 4,
+  "address": "Anse Lazio, Praslin Island",
+  "area": "Praslin Island",
+  "contactNumber": "+248-4-232-000",
+  "rooms": 22,
+  "rating": 4.9,
+  "image": "https://images.unsplash.com/photo-1602002418082-a4443e081dd1",
+  "owner": {
+    "$oid": "69b66bf26b3adde78ac86ce9"
+  },
+  "managers": [
+    {
+      "$oid": "69b66bf26b3adde78ac86cec"
+    }
+  ],
+  "isActive": true,
+  "isAvailable": true,
+  "availableRooms": 22,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-03-15T08:21:07.011Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-22T16:20:29.821Z"
+  },
+  "status": "approved"
+},
+{
+  "_id": {
+    "$oid": "69c799d0a40ca6409424ada2"
+  },
+  "name": "ha",
+  "description": "dfgh",
+  "location": "goa",
+  "latitude": 0,
+  "longitude": 0,
+  "pricePerNight": 1000,
+  "amenities": [
+    "Wifi",
+    "Air conditioning",
+    "TV",
+    "Dryer",
+    "Breakfast",
+    "CCTV",
+    "Workspace",
+    "Gym",
+    "Free parking",
+    "Pool"
+  ],
+  "maxGuests": 2,
+  "address": "hjk",
+  "area": "baga beach",
+  "contactNumber": "7676602661",
+  "rooms": 1,
+  "availableRooms": 1,
+  "rating": 0,
+  "stay_type": "Night",
+  "property_type": "Resorts",
+  "events": [
+    "Party",
+    "Corporate"
+  ],
+  "image": "https://www.tripadvisor.in/Hotel_Review-g297672-d12691488-Reviews-Ramya_Resort_Spa-Udaipur_Udaipur_District_Rajasthan.html",
+  "ownerId": {
+    "$oid": "69c6a722f4dac6739f3cf4be"
+  },
+  "managers": [],
+  "status": "pending",
+  "isActive": true,
+  "isAvailable": true,
+  "promoted": false,
+  "createdAt": {
+    "$date": "2026-03-28T09:05:20.455Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-28T09:05:20.455Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69d3f31ef35f96fa6cc6b81c"
+  },
+  "name": "Blue Lagoon Resort",
+  "description": "An exclusive overwater villa resort nestled in the pristine turquoise waters of the Maldives. Enjoy private infinity pools, world-class diving, and sunset dining on the ocean.",
+  "location": "Maldives",
+  "latitude": 4.1755,
+  "longitude": 73.5093,
+  "pricePerNight": 850,
+  "amenities": [
+    "Infinity Pool",
+    "Private Beach",
+    "Spa",
+    "Diving Center",
+    "Water Sports",
+    "Fine Dining",
+    "Butler Service"
+  ],
+  "maxGuests": 4,
+  "address": "123 Lagoon Way, North Malé Atoll",
+  "area": "North Malé Atoll",
+  "contactNumber": "+960-332-1100",
+  "rooms": 24,
+  "rating": 4.9,
+  "stay_type": "Day Out",
+  "property_type": "Resorts",
+  "events": [
+    "Corporate",
+    "Birthday",
+    "Party",
+    "Wedding"
+  ],
+  "image": "https://images.unsplash.com/photo-1540541338287-41700207dee6",
+  "ownerId": {
+    "$oid": "69b66bf26b3adde78ac86ce9"
+  },
+  "managers": [
+    {
+      "$oid": "69b66bf26b3adde78ac86cec"
+    }
+  ],
+  "status": "approved",
+  "isActive": true,
+  "isAvailable": true,
+  "promoted": false,
+  "availableRooms": 24,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-04-06T17:53:34.474Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-13T15:00:45.343Z"
+  },
+  "enableRoomManagement": false
+},
+{
+  "_id": {
+    "$oid": "69d3f31ef35f96fa6cc6b81d"
+  },
+  "name": "Alpine Summit Retreat",
+  "description": "A charming luxury chalet resort perched high in the Swiss Alps with breathtaking panoramic views of the Matterhorn. Perfect for skiing in winter and hiking in summer.",
+  "location": "Switzerland",
+  "latitude": 46.0207,
+  "longitude": 7.7491,
+  "pricePerNight": 620,
+  "amenities": [
+    "Ski-in/Ski-out",
+    "Fireplace Lounge",
+    "Sauna",
+    "Mountain Biking",
+    "Fondue Restaurant",
+    "Heated Pool"
+  ],
+  "maxGuests": 6,
+  "address": "456 Alpine Road, Zermatt",
+  "area": "Zermatt",
+  "contactNumber": "+41-27-966-0000",
+  "rooms": 18,
+  "rating": 4.7,
+  "stay_type": "Day Out",
+  "property_type": "Resorts",
+  "events": [],
+  "image": "https://images.unsplash.com/photo-1571896349842-33c89424de2d",
+  "ownerId": {
+    "$oid": "69b66bf26b3adde78ac86ce9"
+  },
+  "managers": [
+    {
+      "$oid": "69b66bf26b3adde78ac86cec"
+    }
+  ],
+  "status": "approved",
+  "isActive": true,
+  "isAvailable": true,
+  "promoted": false,
+  "availableRooms": 18,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-04-06T17:53:34.475Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-07T13:44:15.997Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d3f31ef35f96fa6cc6b81e"
+  },
+  "name": "Bali Serenity Villas",
+  "description": "Tucked among terraced rice paddies and tropical gardens in Ubud, this boutique resort offers traditional Balinese architecture with modern luxury. Rejuvenate at the holistic spa or explore sacred temples.",
+  "location": "Bali, Indonesia",
+  "latitude": -8.4312,
+  "longitude": 115.2865,
+  "pricePerNight": 320,
+  "amenities": [
+    "Yoga Pavilion",
+    "Organic Restaurant",
+    "Spa",
+    "Rice Terrace Views",
+    "Cooking Classes",
+    "Private Pool Villas"
+  ],
+  "maxGuests": 3,
+  "address": "88 Jalan Raya Tegallalang, Ubud",
+  "area": "Ubud",
+  "contactNumber": "+62-361-977-577",
+  "rooms": 15,
+  "rating": 4.8,
+  "stay_type": "Day Out",
+  "property_type": "Resorts",
+  "events": [],
+  "image": "https://images.unsplash.com/photo-1537996194471-e657df975ab4",
+  "ownerId": {
+    "$oid": "69b66bf26b3adde78ac86ce9"
+  },
+  "managers": [
+    {
+      "$oid": "69b66bf26b3adde78ac86cec"
+    }
+  ],
+  "status": "approved",
+  "isActive": true,
+  "isAvailable": true,
+  "promoted": false,
+  "availableRooms": 15,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-04-06T17:53:34.476Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-07T13:44:09.371Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d3f31ef35f96fa6cc6b81f"
+  },
+  "name": "Santorini Cliff Hotel",
+  "description": "A stunning whitewashed boutique hotel carved into the volcanic cliffs of Oia, offering iconic caldera views, cave-style suites, and legendary Aegean sunsets from your private terrace.",
+  "location": "Santorini, Greece",
+  "latitude": 36.4618,
+  "longitude": 25.3753,
+  "pricePerNight": 550,
+  "amenities": [
+    "Caldera View",
+    "Cave Suites",
+    "Rooftop Jacuzzi",
+    "Wine Tasting",
+    "Sunset Lounge",
+    "Concierge"
+  ],
+  "maxGuests": 2,
+  "address": "12 Caldera View Street, Oia",
+  "area": "Oia",
+  "contactNumber": "+30-228-607-1234",
+  "rooms": 12,
+  "rating": 4.9,
+  "stay_type": "Day Out",
+  "property_type": "Resorts",
+  "events": [],
+  "image": "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff",
+  "ownerId": {
+    "$oid": "69b66bf26b3adde78ac86ce9"
+  },
+  "managers": [
+    {
+      "$oid": "69b66bf26b3adde78ac86cec"
+    }
+  ],
+  "status": "approved",
+  "isActive": true,
+  "isAvailable": true,
+  "promoted": false,
+  "availableRooms": 12,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-04-06T17:53:34.476Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-07T13:44:14.931Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d3f31ef35f96fa6cc6b820"
+  },
+  "name": "Costa Rica Eco Lodge",
+  "description": "An award-winning eco-luxury lodge surrounded by pristine rainforest canopy near Arenal Volcano. Encounter exotic wildlife, soak in natural hot springs, and zip-line through the treetops.",
+  "location": "Costa Rica",
+  "latitude": 10.4679,
+  "longitude": -84.6427,
+  "pricePerNight": 280,
+  "amenities": [
+    "Hot Springs",
+    "Zip-lining",
+    "Wildlife Tours",
+    "Rainforest Spa",
+    "Volcano Views",
+    "Organic Farm-to-Table"
+  ],
+  "maxGuests": 5,
+  "address": "789 Ruta Arenal, La Fortuna",
+  "area": "La Fortuna de San Carlos",
+  "contactNumber": "+506-2479-1234",
+  "rooms": 20,
+  "rating": 4.6,
+  "stay_type": "Day Out",
+  "property_type": "Resorts",
+  "events": [],
+  "image": "https://images.unsplash.com/photo-1596394516093-501ba68a0ba6",
+  "ownerId": {
+    "$oid": "69b66bf26b3adde78ac86ce9"
+  },
+  "managers": [
+    {
+      "$oid": "69b66bf26b3adde78ac86cec"
+    }
+  ],
+  "status": "approved",
+  "isActive": true,
+  "isAvailable": true,
+  "promoted": false,
+  "availableRooms": 20,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-04-06T17:53:34.476Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-07T13:44:11.597Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d3f31ef35f96fa6cc6b821"
+  },
+  "name": "Kyoto Garden Ryokan",
+  "description": "An authentic Japanese ryokan experience in the heart of Kyoto's historic Higashiyama district. Tatami rooms, kaiseki cuisine, private onsen baths, and serene zen garden views.",
+  "location": "Kyoto, Japan",
+  "latitude": 35.0036,
+  "longitude": 135.7756,
+  "pricePerNight": 450,
+  "amenities": [
+    "Private Onsen",
+    "Zen Garden",
+    "Kaiseki Dining",
+    "Tea Ceremony",
+    "Kimono Rental",
+    "Temple Walking Tours"
+  ],
+  "maxGuests": 2,
+  "address": "34 Gion Shinbashi, Higashiyama-ku",
+  "area": "Higashiyama",
+  "contactNumber": "+81-75-561-0001",
+  "rooms": 10,
+  "rating": 4.8,
+  "stay_type": "Day Out",
+  "property_type": "Resorts",
+  "events": [],
+  "image": "https://images.unsplash.com/photo-1528360983277-13d401cdc186",
+  "ownerId": {
+    "$oid": "69b66bf26b3adde78ac86ce9"
+  },
+  "managers": [
+    {
+      "$oid": "69b66bf26b3adde78ac86cec"
+    }
+  ],
+  "status": "approved",
+  "isActive": true,
+  "isAvailable": true,
+  "promoted": false,
+  "availableRooms": 10,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-04-06T17:53:34.476Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-07T13:44:01.914Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d3f31ef35f96fa6cc6b822"
+  },
+  "name": "Dubai Oasis Palace",
+  "description": "An ultra-luxury desert palace resort offering Arabian opulence at its finest. Private beach, championship golf, gold-leaf spa treatments, and Michelin-starred rooftop dining with skyline views.",
+  "location": "Dubai, UAE",
+  "latitude": 25.1124,
+  "longitude": 55.139,
+  "pricePerNight": 1200,
+  "amenities": [
+    "Private Beach",
+    "Championship Golf",
+    "Gold Spa",
+    "Helipad",
+    "Underwater Restaurant",
+    "Luxury Yacht Charter"
+  ],
+  "maxGuests": 8,
+  "address": "1 Palm Jumeirah Crescent Road",
+  "area": "Palm Jumeirah",
+  "contactNumber": "+971-4-888-0000",
+  "rooms": 40,
+  "rating": 4.9,
+  "stay_type": "Day Out",
+  "property_type": "Resorts",
+  "events": [],
+  "image": "https://images.unsplash.com/photo-1582719508461-905c673771fd",
+  "ownerId": {
+    "$oid": "69b66bf26b3adde78ac86ce9"
+  },
+  "managers": [
+    {
+      "$oid": "69b66bf26b3adde78ac86cec"
+    }
+  ],
+  "status": "approved",
+  "isActive": true,
+  "isAvailable": true,
+  "promoted": false,
+  "availableRooms": 40,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-04-06T17:53:34.476Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-07T13:44:04.132Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d3f31ef35f96fa6cc6b823"
+  },
+  "name": "Patagonia Wilderness Lodge",
+  "description": "A remote luxury lodge at the edge of Torres del Paine National Park. Floor-to-ceiling windows frame jagged peaks and glacial lakes while you warm up by the crackling fire.",
+  "location": "Patagonia, Chile",
+  "latitude": -51,
+  "longitude": -73,
+  "pricePerNight": 480,
+  "amenities": [
+    "Glacier Trekking",
+    "Horse Riding",
+    "Wildlife Safaris",
+    "Panoramic Windows",
+    "Fireplace Suites",
+    "Stargazing Deck"
+  ],
+  "maxGuests": 4,
+  "address": "Km 74 Ruta Y-290, Torres del Paine",
+  "area": "Torres del Paine",
+  "contactNumber": "+56-61-241-3000",
+  "rooms": 14,
+  "rating": 4.7,
+  "stay_type": "Day Out",
+  "property_type": "Resorts",
+  "events": [],
+  "image": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa",
+  "ownerId": {
+    "$oid": "69b66bf26b3adde78ac86ce9"
+  },
+  "managers": [
+    {
+      "$oid": "69b66bf26b3adde78ac86cec"
+    }
+  ],
+  "status": "approved",
+  "isActive": true,
+  "isAvailable": true,
+  "promoted": false,
+  "availableRooms": 14,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-04-06T17:53:34.476Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-07T13:44:12.133Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d3f31ef35f96fa6cc6b824"
+  },
+  "name": "Amalfi Coast Villa",
+  "description": "A centuries-old cliffside villa transformed into a boutique resort overlooking the sparkling Mediterranean Sea. Lemon groves, hand-painted tiles, and authentic Italian cuisine define this romantic escape.",
+  "location": "Amalfi Coast, Italy",
+  "latitude": 40.6281,
+  "longitude": 14.485,
+  "pricePerNight": 700,
+  "amenities": [
+    "Sea View Terraces",
+    "Wine Cellar",
+    "Italian Cooking Classes",
+    "Boat Excursions",
+    "Lemon Garden",
+    "Cliffside Pool"
+  ],
+  "maxGuests": 3,
+  "address": "22 Via Positanesi d'America, Positano",
+  "area": "Positano",
+  "contactNumber": "+39-089-875-066",
+  "rooms": 16,
+  "rating": 4.8,
+  "stay_type": "Day Out",
+  "property_type": "Resorts",
+  "events": [],
+  "image": "https://images.unsplash.com/photo-1455587734955-081b22074882",
+  "ownerId": {
+    "$oid": "69b66bf26b3adde78ac86ce9"
+  },
+  "managers": [
+    {
+      "$oid": "69b66bf26b3adde78ac86cec"
+    }
+  ],
+  "status": "approved",
+  "isActive": true,
+  "isAvailable": true,
+  "promoted": false,
+  "availableRooms": 16,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-04-06T17:53:34.476Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-07T13:44:10.890Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d3f31ef35f96fa6cc6b825"
+  },
+  "name": "Seychelles Pearl Resort",
+  "description": "A barefoot-luxury island resort on a private stretch of powdered-white beach in the Seychelles. Giant granite boulders, crystal-clear lagoons, and rare Aldabra tortoises make this a paradise unlike any other.",
+  "location": "Seychelles",
+  "latitude": -4.2985,
+  "longitude": 55.7341,
+  "pricePerNight": 920,
+  "amenities": [
+    "Private Beach",
+    "Snorkeling",
+    "Nature Reserve",
+    "Overwater Bar",
+    "Couples Spa",
+    "Island Hopping Tours"
+  ],
+  "maxGuests": 4,
+  "address": "Anse Lazio, Praslin Island",
+  "area": "Praslin Island",
+  "contactNumber": "+248-4-232-000",
+  "rooms": 22,
+  "rating": 4.9,
+  "stay_type": "Day Out",
+  "property_type": "Resorts",
+  "events": [],
+  "image": "https://images.unsplash.com/photo-1602002418082-a4443e081dd1",
+  "ownerId": {
+    "$oid": "69b66bf26b3adde78ac86ce9"
+  },
+  "managers": [
+    {
+      "$oid": "69b66bf26b3adde78ac86cec"
+    }
+  ],
+  "status": "approved",
+  "isActive": true,
+  "isAvailable": true,
+  "promoted": false,
+  "availableRooms": 22,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-04-06T17:53:34.477Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-07T13:43:59.976Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d4f768b59b7d30d8c2f1a6"
+  },
+  "name": "sunburn",
+  "description": "sedyghjkml,'",
+  "location": "ghjlk",
+  "latitude": 0,
+  "longitude": 0,
+  "pricePerNight": 1200,
+  "amenities": [
+    "Air conditioning",
+    "Wifi"
+  ],
+  "maxGuests": 2,
+  "address": "yughjnlk;ml",
+  "area": "ftughij",
+  "contactNumber": "8645386453",
+  "rooms": 1,
+  "availableRooms": 1,
+  "rating": 0,
+  "stay_type": "Day Out",
+  "property_type": "Resorts",
+  "events": [
+    "Party"
+  ],
+  "image": "https://da6f96fad95d18ccaa8167a8c3baeabf.r2.cloudflarestorage.com/resorts/resorts/images-1775564627162-380452170.ico",
+  "ownerId": {
+    "$oid": "69b66bf26b3adde78ac86ce9"
+  },
+  "managers": [],
+  "status": "approved",
+  "isActive": false,
+  "isAvailable": true,
+  "promoted": false,
+  "createdAt": {
+    "$date": "2026-04-07T12:24:08.894Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-07T13:51:22.142Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69d50cad55b9cce28b9ec3ba"
+  },
+  "name": "testresort",
+  "description": "qwertyuio",
+  "location": "goa",
+  "latitude": 0,
+  "longitude": 0,
+  "pricePerNight": 1234,
+  "amenities": [
+    "Wifi",
+    "Kitchen",
+    "Free parking",
+    "CCTV",
+    "Workspace",
+    "Gym",
+    "Pool",
+    "Breakfast"
+  ],
+  "maxGuests": 2,
+  "address": "hdhfgmjmbhjh",
+  "area": "qwertyu",
+  "contactNumber": "4345123541",
+  "rooms": 1,
+  "availableRooms": 1,
+  "rating": 0,
+  "stay_type": "Night",
+  "property_type": "Resorts",
+  "events": [
+    "Party",
+    "Birthday"
+  ],
+  "image": "https://pub-d9d9ef7e12594acab5b0bcdf7275ec96.r2.dev/resorts/images-1775570055523-761320087.jpg",
+  "ownerId": {
+    "$oid": "69b66bf26b3adde78ac86ce9"
+  },
+  "managers": [],
+  "status": "approved",
+  "isActive": false,
+  "isAvailable": true,
+  "promoted": false,
+  "createdAt": {
+    "$date": "2026-04-07T13:54:53.032Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-08T03:01:06.339Z"
+  },
+  "__v": 0
+}]

@@ -1,0 +1,446 @@
+[
+    {
+        "spec_score": "68",
+        "name": "poco c31 64gb"
+    },
+    {
+        "spec_score": "68",
+        "name": "poco c50"
+    },
+    {
+        "spec_score": "69",
+        "name": "poco c3"
+    },
+    {
+        "spec_score": "68",
+        "name": "poco c31"
+    },
+    {
+        "spec_score": "69",
+        "name": "poco c50 3gb ram"
+    },
+    {
+        "spec_score": "70",
+        "name": "poco c3 64gb"
+    },
+    {
+        "spec_score": "72",
+        "name": "poco c51"
+    },
+    {
+        "spec_score": "72",
+        "name": "poco c61"
+    },
+    {
+        "spec_score": "73",
+        "name": "poco c51 128gb"
+    },
+    {
+        "spec_score": "73",
+        "name": "poco c61 128gb"
+    },
+    {
+        "spec_score": "75",
+        "name": "poco c55 128gb"
+    },
+    {
+        "spec_score": "74",
+        "name": "poco c55"
+    },
+    {
+        "spec_score": "74",
+        "name": "poco c65 256gb"
+    },
+    {
+        "spec_score": "74",
+        "name": "poco c65"
+    },
+    {
+        "spec_score": "75",
+        "name": "poco c71 128gb"
+    },
+    {
+        "spec_score": "77",
+        "name": "poco c75 128gb"
+    },
+    {
+        "spec_score": "74",
+        "name": "poco c65 6gb ram"
+    },
+    {
+        "spec_score": "75",
+        "name": "poco c71"
+    },
+    {
+        "spec_score": "77",
+        "name": "poco c75"
+    },
+    {
+        "spec_score": "78",
+        "name": "poco c85 5g 6gb ram"
+    },
+    {
+        "spec_score": "78",
+        "name": "poco c85 5g"
+    },
+    {
+        "spec_score": "78",
+        "name": "poco f1 128gb"
+    },
+    {
+        "spec_score": "78",
+        "name": "poco c85 5g 8gb ram"
+    },
+    {
+        "spec_score": "78",
+        "name": "poco f1 armoured edition"
+    },
+    {
+        "spec_score": "78",
+        "name": "poco f1 256gb"
+    },
+    {
+        "spec_score": "77",
+        "name": "poco f1"
+    },
+    {
+        "spec_score": "82",
+        "name": "poco f3 gt 8gb ram"
+    },
+    {
+        "spec_score": "82",
+        "name": "poco f3 gt 256gb"
+    },
+    {
+        "spec_score": "82",
+        "name": "poco f3 gt"
+    },
+    {
+        "spec_score": "85",
+        "name": "poco f4 5g 256gb"
+    },
+    {
+        "spec_score": "85",
+        "name": "poco f4 5g 8gb ram"
+    },
+    {
+        "spec_score": "85",
+        "name": "poco f4 5g"
+    },
+    {
+        "spec_score": "86",
+        "name": "poco f5"
+    },
+    {
+        "spec_score": "87",
+        "name": "poco f5 256gb"
+    },
+    {
+        "spec_score": "89",
+        "name": "poco f6 12gb ram"
+    },
+    {
+        "spec_score": "89",
+        "name": "poco f6 deadpool edition"
+    },
+    {
+        "spec_score": "89",
+        "name": "poco f6 512gb"
+    },
+    {
+        "spec_score": "89",
+        "name": "poco f6"
+    },
+    {
+        "spec_score": "92",
+        "name": "poco f7"
+    },
+    {
+        "spec_score": "92",
+        "name": "poco f7 512gb"
+    },
+    {
+        "spec_score": "92",
+        "name": "poco f7 pro"
+    },
+    {
+        "spec_score": "96",
+        "name": "poco f7 ultra"
+    },
+    {
+        "spec_score": "98",
+        "name": "poco f8 ultra"
+    },
+    {
+        "spec_score": "75",
+        "name": "poco m2 128gb"
+    },
+    {
+        "spec_score": "75",
+        "name": "poco m2"
+    },
+    {
+        "spec_score": "78",
+        "name": "poco m2 pro 128gb"
+    },
+    {
+        "spec_score": "79",
+        "name": "poco m2 pro 6gb ram"
+    },
+    {
+        "spec_score": "78",
+        "name": "poco m2 pro"
+    },
+    {
+        "spec_score": "76",
+        "name": "poco m3 4gb ram"
+    },
+    {
+        "spec_score": "76",
+        "name": "poco m3"
+    },
+    {
+        "spec_score": "78",
+        "name": "poco m3 pro 5g 128gb"
+    },
+    {
+        "spec_score": "77",
+        "name": "poco m3 pro 5g"
+    },
+    {
+        "spec_score": null,
+        "name": "poco m2 4gb ram"
+    },
+    {
+        "spec_score": "76",
+        "name": "poco m4 5g"
+    },
+    {
+        "spec_score": "77",
+        "name": "poco m4 5g 128gb"
+    },
+    {
+        "spec_score": "78",
+        "name": "poco m4 pro 128gb"
+    },
+    {
+        "spec_score": "78",
+        "name": "poco m4 pro 5g 128gb"
+    },
+    {
+        "spec_score": null,
+        "name": "poco m3 128gb"
+    },
+    {
+        "spec_score": "78",
+        "name": "poco m4 pro 5g 8gb ram"
+    },
+    {
+        "spec_score": "78",
+        "name": "poco m4 pro"
+    },
+    {
+        "spec_score": "78",
+        "name": "poco m4 pro 5g"
+    },
+    {
+        "spec_score": "79",
+        "name": "poco m4 pro 8gb ram"
+    },
+    {
+        "spec_score": "78",
+        "name": "poco m5 128gb"
+    },
+    {
+        "spec_score": "77",
+        "name": "poco m5"
+    },
+    {
+        "spec_score": "77",
+        "name": "poco m6 256gb"
+    },
+    {
+        "spec_score": "76",
+        "name": "poco m6 64gb"
+    },
+    {
+        "spec_score": "77",
+        "name": "poco m6 6gb ram"
+    },
+    {
+        "spec_score": "79",
+        "name": "poco m6 plus 8gb ram"
+    },
+    {
+        "spec_score": "78",
+        "name": "poco m6 plus"
+    },
+    {
+        "spec_score": "78",
+        "name": "poco m6 pro 5g 128gb"
+    },
+    {
+        "spec_score": "76",
+        "name": "poco m6"
+    },
+    {
+        "spec_score": "78",
+        "name": "poco m6 pro 5g 256gb"
+    },
+    {
+        "spec_score": "78",
+        "name": "poco m6 pro 5g 4gb ram"
+    },
+    {
+        "spec_score": "78",
+        "name": "poco m6 pro 5g"
+    },
+    {
+        "spec_score": "78",
+        "name": "poco m7 8gb ram"
+    },
+    {
+        "spec_score": "78",
+        "name": "poco m7 plus 4gb"
+    },
+    {
+        "spec_score": "79",
+        "name": "poco m7 plus 8gb"
+    },
+    {
+        "spec_score": "79",
+        "name": "poco m7 plus"
+    },
+    {
+        "spec_score": "78",
+        "name": "poco m7"
+    },
+    {
+        "spec_score": "82",
+        "name": "poco m7 pro"
+    },
+    {
+        "spec_score": "82",
+        "name": "poco m7 pro 256gb"
+    },
+    {
+        "spec_score": "82",
+        "name": "poco m8 256gb 8gb ram"
+    },
+    {
+        "spec_score": "82",
+        "name": "poco m8 8gb ram"
+    },
+    {
+        "spec_score": "81",
+        "name": "poco m8"
+    },
+    {
+        "spec_score": "86",
+        "name": "poco m8 pro"
+    },
+    {
+        "spec_score": "79",
+        "name": "poco x2 128gb"
+    },
+    {
+        "spec_score": "79",
+        "name": "poco x2 256gb"
+    },
+    {
+        "spec_score": "79",
+        "name": "poco x2"
+    },
+    {
+        "spec_score": "79",
+        "name": "poco x3 128gb"
+    },
+    {
+        "spec_score": "79",
+        "name": "poco x3"
+    },
+    {
+        "spec_score": "80",
+        "name": "poco x3 8gb ram"
+    },
+    {
+        "spec_score": "81",
+        "name": "poco x3 pro"
+    },
+    {
+        "spec_score": "81",
+        "name": "poco x3 pro 8gb ram"
+    },
+    {
+        "spec_score": "79",
+        "name": "poco x4 pro 128gb"
+    },
+    {
+        "spec_score": "80",
+        "name": "poco x4 pro 8gb ram"
+    },
+    {
+        "spec_score": "79",
+        "name": "poco x4 pro"
+    },
+    {
+        "spec_score": "80",
+        "name": "poco x5 256gb"
+    },
+    {
+        "spec_score": "80",
+        "name": "poco x5"
+    },
+    {
+        "spec_score": "83",
+        "name": "poco x5 pro 256gb"
+    },
+    {
+        "spec_score": "83",
+        "name": "poco x5 pro"
+    },
+    {
+        "spec_score": "85",
+        "name": "poco x6 5g 12gb ram"
+    },
+    {
+        "spec_score": "85",
+        "name": "poco x6 5g 512gb"
+    },
+    {
+        "spec_score": "85",
+        "name": "poco x6 5g"
+    },
+    {
+        "spec_score": "80",
+        "name": "poco x6 neo 256gb"
+    },
+    {
+        "spec_score": "79",
+        "name": "poco x6 neo"
+    },
+    {
+        "spec_score": "88",
+        "name": "poco x6 pro 512gb"
+    },
+    {
+        "spec_score": "87",
+        "name": "poco x6 pro"
+    },
+    {
+        "spec_score": "85",
+        "name": "poco x7 256gb"
+    },
+    {
+        "spec_score": "85",
+        "name": "poco x7"
+    },
+    {
+        "spec_score": "91",
+        "name": "poco x7 pro 12gb ram"
+    },
+    {
+        "spec_score": "91",
+        "name": "poco x7 pro"
+    }
+]

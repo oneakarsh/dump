@@ -1,0 +1,1162 @@
+[
+    {
+        "spec_score": "90",
+        "name": "vivo s50"
+    },
+    {
+        "spec_score": "96",
+        "name": "vivo s50 pro mini"
+    },
+    {
+        "spec_score": "76",
+        "name": "vivo g3"
+    },
+    {
+        "spec_score": "78",
+        "name": "vivo s1 pro"
+    },
+    {
+        "spec_score": "78",
+        "name": "vivo t1 44w 6gb ram"
+    },
+    {
+        "spec_score": "77",
+        "name": "vivo s1"
+    },
+    {
+        "spec_score": "78",
+        "name": "vivo t1 44w 8gb ram"
+    },
+    {
+        "spec_score": "79",
+        "name": "vivo t1 8gb ram"
+    },
+    {
+        "spec_score": "82",
+        "name": "vivo t1 pro 5g 8gb ram"
+    },
+    {
+        "spec_score": "79",
+        "name": "vivo t1"
+    },
+    {
+        "spec_score": "79",
+        "name": "vivo t1 6gb ram"
+    },
+    {
+        "spec_score": "77",
+        "name": "vivo t1 44w"
+    },
+    {
+        "spec_score": "82",
+        "name": "vivo t1 pro 5g"
+    },
+    {
+        "spec_score": "77",
+        "name": "vivo t1x 4g 128gb"
+    },
+    {
+        "spec_score": "77",
+        "name": "vivo t1x 4g"
+    },
+    {
+        "spec_score": "81",
+        "name": "vivo t2"
+    },
+    {
+        "spec_score": "81",
+        "name": "vivo t2 8gb ram"
+    },
+    {
+        "spec_score": "77",
+        "name": "vivo t1x 4g 6gb ram"
+    },
+    {
+        "spec_score": "83",
+        "name": "vivo t2 pro 256gb"
+    },
+    {
+        "spec_score": "83",
+        "name": "vivo t2 pro"
+    },
+    {
+        "spec_score": "80",
+        "name": "vivo t2x 6gb ram"
+    },
+    {
+        "spec_score": "81",
+        "name": "vivo t2x 8gb ram"
+    },
+    {
+        "spec_score": "80",
+        "name": "vivo t2x"
+    },
+    {
+        "spec_score": "77",
+        "name": "vivo t3 lite 6gb ram"
+    },
+    {
+        "spec_score": "83",
+        "name": "vivo t3 256gb"
+    },
+    {
+        "spec_score": "77",
+        "name": "vivo t3 lite"
+    },
+    {
+        "spec_score": "83",
+        "name": "vivo t3"
+    },
+    {
+        "spec_score": "85",
+        "name": "vivo t3 pro"
+    },
+    {
+        "spec_score": "85",
+        "name": "vivo t3 pro 256gb"
+    },
+    {
+        "spec_score": "90",
+        "name": "vivo t3 ultra 12gb ram"
+    },
+    {
+        "spec_score": "90",
+        "name": "vivo t3 ultra 256gb"
+    },
+    {
+        "spec_score": "90",
+        "name": "vivo t3 ultra"
+    },
+    {
+        "spec_score": "80",
+        "name": "vivo t3x 6gb ram"
+    },
+    {
+        "spec_score": "81",
+        "name": "vivo t3x 8gb ram"
+    },
+    {
+        "spec_score": "80",
+        "name": "vivo t3x"
+    },
+    {
+        "spec_score": "87",
+        "name": "vivo t4 12gb ram"
+    },
+    {
+        "spec_score": "76",
+        "name": "vivo t4 lite 64gb"
+    },
+    {
+        "spec_score": "77",
+        "name": "vivo t4 lite 6gb ram"
+    },
+    {
+        "spec_score": "86",
+        "name": "vivo t4 256gb"
+    },
+    {
+        "spec_score": "77",
+        "name": "vivo t4 lite 8gb ram"
+    },
+    {
+        "spec_score": "76",
+        "name": "vivo t4 lite"
+    },
+    {
+        "spec_score": "86",
+        "name": "vivo t4"
+    },
+    {
+        "spec_score": "87",
+        "name": "vivo t4 pro 256gb 12gb ram"
+    },
+    {
+        "spec_score": "86",
+        "name": "vivo t4 pro 256gb"
+    },
+    {
+        "spec_score": "86",
+        "name": "vivo t4 pro"
+    },
+    {
+        "spec_score": "93",
+        "name": "vivo t4 ultra 12gb ram"
+    },
+    {
+        "spec_score": "92",
+        "name": "vivo t4 ultra"
+    },
+    {
+        "spec_score": "93",
+        "name": "vivo t4 ultra 512gb"
+    },
+    {
+        "spec_score": "85",
+        "name": "vivo t4r 256gb 12gb ram"
+    },
+    {
+        "spec_score": "85",
+        "name": "vivo t4r 256gb"
+    },
+    {
+        "spec_score": "85",
+        "name": "vivo t4r"
+    },
+    {
+        "spec_score": "81",
+        "name": "vivo t4x 256gb"
+    },
+    {
+        "spec_score": "81",
+        "name": "vivo t4x 8gb ram"
+    },
+    {
+        "spec_score": "81",
+        "name": "vivo t4x"
+    },
+    {
+        "spec_score": "68",
+        "name": "vivo u10 4gb ram"
+    },
+    {
+        "spec_score": "68",
+        "name": "vivo u10"
+    },
+    {
+        "spec_score": "77",
+        "name": "vivo u20"
+    },
+    {
+        "spec_score": "77",
+        "name": "vivo v11 new"
+    },
+    {
+        "spec_score": "78",
+        "name": "vivo v15 pro 8gb ram"
+    },
+    {
+        "spec_score": "73",
+        "name": "vivo v15"
+    },
+    {
+        "spec_score": "78",
+        "name": "vivo v15 pro"
+    },
+    {
+        "spec_score": "80",
+        "name": "vivo v17"
+    },
+    {
+        "spec_score": "75",
+        "name": "vivo v17 pro"
+    },
+    {
+        "spec_score": "79",
+        "name": "vivo v19 256gb"
+    },
+    {
+        "spec_score": "79",
+        "name": "vivo v19"
+    },
+    {
+        "spec_score": "80",
+        "name": "vivo v20 2021 256gb"
+    },
+    {
+        "spec_score": "80",
+        "name": "vivo v20 2021"
+    },
+    {
+        "spec_score": "80",
+        "name": "vivo v20 256gb"
+    },
+    {
+        "spec_score": "80",
+        "name": "vivo v20"
+    },
+    {
+        "spec_score": "82",
+        "name": "vivo v20 pro"
+    },
+    {
+        "spec_score": "77",
+        "name": "vivo v20 se"
+    },
+    {
+        "spec_score": "82",
+        "name": "vivo v21 5g 256gb"
+    },
+    {
+        "spec_score": "82",
+        "name": "vivo v21 5g"
+    },
+    {
+        "spec_score": "80",
+        "name": "vivo v21e 5g"
+    },
+    {
+        "spec_score": "82",
+        "name": "vivo v23 5g 256gb"
+    },
+    {
+        "spec_score": "82",
+        "name": "vivo v23 5g"
+    },
+    {
+        "spec_score": "85",
+        "name": "vivo v23 pro 5g 256gb"
+    },
+    {
+        "spec_score": "81",
+        "name": "vivo v23e 5g"
+    },
+    {
+        "spec_score": "85",
+        "name": "vivo v23 pro 5g"
+    },
+    {
+        "spec_score": "84",
+        "name": "vivo v25 5g 256gb"
+    },
+    {
+        "spec_score": "83",
+        "name": "vivo v25 5g"
+    },
+    {
+        "spec_score": "86",
+        "name": "vivo v25 pro 5g 256gb"
+    },
+    {
+        "spec_score": "86",
+        "name": "vivo v25 pro 5g"
+    },
+    {
+        "spec_score": "87",
+        "name": "vivo v27 256gb"
+    },
+    {
+        "spec_score": "86",
+        "name": "vivo v27"
+    },
+    {
+        "spec_score": "88",
+        "name": "vivo v27 pro 12gb ram"
+    },
+    {
+        "spec_score": "87",
+        "name": "vivo v27 pro 256gb"
+    },
+    {
+        "spec_score": "87",
+        "name": "vivo v27 pro"
+    },
+    {
+        "spec_score": "86",
+        "name": "vivo v29 256gb"
+    },
+    {
+        "spec_score": "86",
+        "name": "vivo v29"
+    },
+    {
+        "spec_score": "88",
+        "name": "vivo v29 pro 12gb ram"
+    },
+    {
+        "spec_score": "83",
+        "name": "vivo v29e 256gb"
+    },
+    {
+        "spec_score": "88",
+        "name": "vivo v29 pro"
+    },
+    {
+        "spec_score": "82",
+        "name": "vivo v29e"
+    },
+    {
+        "spec_score": "87",
+        "name": "vivo v30 12gb ram"
+    },
+    {
+        "spec_score": "87",
+        "name": "vivo v30"
+    },
+    {
+        "spec_score": "88",
+        "name": "vivo v30 pro 512gb"
+    },
+    {
+        "spec_score": "87",
+        "name": "vivo v30 pro"
+    },
+    {
+        "spec_score": "85",
+        "name": "vivo v30e 256gb"
+    },
+    {
+        "spec_score": "85",
+        "name": "vivo v30e"
+    },
+    {
+        "spec_score": "87",
+        "name": "vivo v40 256gb"
+    },
+    {
+        "spec_score": "87",
+        "name": "vivo v40 512gb"
+    },
+    {
+        "spec_score": "87",
+        "name": "vivo v40"
+    },
+    {
+        "spec_score": "90",
+        "name": "vivo v40 pro"
+    },
+    {
+        "spec_score": "91",
+        "name": "vivo v40 pro 512gb"
+    },
+    {
+        "spec_score": "86",
+        "name": "vivo v40e 256gb"
+    },
+    {
+        "spec_score": "86",
+        "name": "vivo v40e"
+    },
+    {
+        "spec_score": "87",
+        "name": "vivo v50 256gb"
+    },
+    {
+        "spec_score": "87",
+        "name": "vivo v50 512gb"
+    },
+    {
+        "spec_score": "80",
+        "name": "vivo v50 lite"
+    },
+    {
+        "spec_score": "87",
+        "name": "vivo v50"
+    },
+    {
+        "spec_score": "86",
+        "name": "vivo v50e 256gb"
+    },
+    {
+        "spec_score": "86",
+        "name": "vivo v50e"
+    },
+    {
+        "spec_score": "88",
+        "name": "vivo v60 256gb 12gb ram"
+    },
+    {
+        "spec_score": "88",
+        "name": "vivo v60 256gb"
+    },
+    {
+        "spec_score": "88",
+        "name": "vivo v60 512gb 16gb ram"
+    },
+    {
+        "spec_score": "88",
+        "name": "vivo v60 lite"
+    },
+    {
+        "spec_score": "88",
+        "name": "vivo v60"
+    },
+    {
+        "spec_score": "90",
+        "name": "vivo v60e 256gb 12gb ram"
+    },
+    {
+        "spec_score": "90",
+        "name": "vivo v60e 256gb"
+    },
+    {
+        "spec_score": "86",
+        "name": "vivo v60e"
+    },
+    {
+        "spec_score": "90",
+        "name": "vivo v70 elite"
+    },
+    {
+        "spec_score": "73",
+        "name": "vivo v7 plus"
+    },
+    {
+        "spec_score": "89",
+        "name": "vivo v70"
+    },
+    {
+        "spec_score": "73",
+        "name": "vivo v9 youth"
+    },
+    {
+        "spec_score": "94",
+        "name": "vivo x fold 3 pro"
+    },
+    {
+        "spec_score": "75",
+        "name": "vivo v9"
+    },
+    {
+        "spec_score": "94",
+        "name": "vivo x fold 5"
+    },
+    {
+        "spec_score": "94",
+        "name": "vivo x100 512gb"
+    },
+    {
+        "spec_score": "94",
+        "name": "vivo x100"
+    },
+    {
+        "spec_score": "95",
+        "name": "vivo x100 pro 5g"
+    },
+    {
+        "spec_score": "95",
+        "name": "vivo x200 512gb"
+    },
+    {
+        "spec_score": "95",
+        "name": "vivo x200 fe 512gb"
+    },
+    {
+        "spec_score": "94",
+        "name": "vivo x200 fe"
+    },
+    {
+        "spec_score": "95",
+        "name": "vivo x200"
+    },
+    {
+        "spec_score": "96",
+        "name": "vivo x200 pro"
+    },
+    {
+        "spec_score": "98",
+        "name": "vivo x200 ultra"
+    },
+    {
+        "spec_score": "95",
+        "name": "vivo x200t 512gb"
+    },
+    {
+        "spec_score": "88",
+        "name": "vivo x200s"
+    },
+    {
+        "spec_score": "95",
+        "name": "vivo x200t"
+    },
+    {
+        "spec_score": "76",
+        "name": "vivo x21"
+    },
+    {
+        "spec_score": "98",
+        "name": "vivo x300 512gb 16gb ram"
+    },
+    {
+        "spec_score": "98",
+        "name": "vivo x300 512gb"
+    },
+    {
+        "spec_score": "93",
+        "name": "vivo x300 fe"
+    },
+    {
+        "spec_score": "97",
+        "name": "vivo x300"
+    },
+    {
+        "spec_score": "97",
+        "name": "vivo x300 pro"
+    },
+    {
+        "spec_score": "82",
+        "name": "vivo x50 256gb"
+    },
+    {
+        "spec_score": "82",
+        "name": "vivo x50"
+    },
+    {
+        "spec_score": "81",
+        "name": "vivo x50 pro"
+    },
+    {
+        "spec_score": "86",
+        "name": "vivo x60 256gb"
+    },
+    {
+        "spec_score": "85",
+        "name": "vivo x60"
+    },
+    {
+        "spec_score": "88",
+        "name": "vivo x60 pro plus"
+    },
+    {
+        "spec_score": "86",
+        "name": "vivo x70 pro 256gb"
+    },
+    {
+        "spec_score": "86",
+        "name": "vivo x70 pro 12gb ram"
+    },
+    {
+        "spec_score": "85",
+        "name": "vivo x60 pro"
+    },
+    {
+        "spec_score": "86",
+        "name": "vivo x70 pro"
+    },
+    {
+        "spec_score": "86",
+        "name": "vivo x80 5g 256gb"
+    },
+    {
+        "spec_score": "88",
+        "name": "vivo x70 pro plus"
+    },
+    {
+        "spec_score": "86",
+        "name": "vivo x80 5g"
+    },
+    {
+        "spec_score": "89",
+        "name": "vivo x80 pro 5g"
+    },
+    {
+        "spec_score": "89",
+        "name": "vivo x90 5g 12gb ram"
+    },
+    {
+        "spec_score": "89",
+        "name": "vivo x90 5g"
+    },
+    {
+        "spec_score": "87",
+        "name": "vivo x90 pro"
+    },
+    {
+        "spec_score": "71",
+        "name": "vivo y01"
+    },
+    {
+        "spec_score": "70",
+        "name": "vivo y02"
+    },
+    {
+        "spec_score": "71",
+        "name": "vivo y02t"
+    },
+    {
+        "spec_score": "82",
+        "name": "vivo y100"
+    },
+    {
+        "spec_score": "80",
+        "name": "vivo y100a 256gb"
+    },
+    {
+        "spec_score": "79",
+        "name": "vivo y100a"
+    },
+    {
+        "spec_score": "71",
+        "name": "vivo y11 2019"
+    },
+    {
+        "spec_score": "73",
+        "name": "vivo y12 64gb"
+    },
+    {
+        "spec_score": "73",
+        "name": "vivo y12"
+    },
+    {
+        "spec_score": "71",
+        "name": "vivo y12g 64gb"
+    },
+    {
+        "spec_score": "71",
+        "name": "vivo y12g"
+    },
+    {
+        "spec_score": "72",
+        "name": "vivo y12s"
+    },
+    {
+        "spec_score": "73",
+        "name": "vivo y15 2019"
+    },
+    {
+        "spec_score": "71",
+        "name": "vivo y15c 64gb"
+    },
+    {
+        "spec_score": "71",
+        "name": "vivo y15c"
+    },
+    {
+        "spec_score": "71",
+        "name": "vivo y15s 2021"
+    },
+    {
+        "spec_score": "71",
+        "name": "vivo y15s 2021 64gb"
+    },
+    {
+        "spec_score": "71",
+        "name": "vivo y16 128gb"
+    },
+    {
+        "spec_score": "71",
+        "name": "vivo y16 3gb ram"
+    },
+    {
+        "spec_score": "71",
+        "name": "vivo y16 64gb"
+    },
+    {
+        "spec_score": "71",
+        "name": "vivo y16"
+    },
+    {
+        "spec_score": "73",
+        "name": "vivo y17"
+    },
+    {
+        "spec_score": "75",
+        "name": "vivo y17s 128gb"
+    },
+    {
+        "spec_score": "75",
+        "name": "vivo y17s"
+    },
+    {
+        "spec_score": "75",
+        "name": "vivo y18 128gb"
+    },
+    {
+        "spec_score": "75",
+        "name": "vivo y18"
+    },
+    {
+        "spec_score": "73",
+        "name": "vivo y18e"
+    },
+    {
+        "spec_score": "72",
+        "name": "vivo y18i"
+    },
+    {
+        "spec_score": "75",
+        "name": "vivo y19 5g"
+    },
+    {
+        "spec_score": "76",
+        "name": "vivo y19 5g 6gb ram"
+    },
+    {
+        "spec_score": "75",
+        "name": "vivo y19 5g 128gb"
+    },
+    {
+        "spec_score": "76",
+        "name": "vivo y19s 5g 128gb 6gb ram"
+    },
+    {
+        "spec_score": "73",
+        "name": "vivo y19e"
+    },
+    {
+        "spec_score": "76",
+        "name": "vivo y19s 5g 128gb"
+    },
+    {
+        "spec_score": "76",
+        "name": "vivo y19s 5g"
+    },
+    {
+        "spec_score": "71",
+        "name": "vivo y1s 3gb ram"
+    },
+    {
+        "spec_score": "73",
+        "name": "vivo y20 6gb ram"
+    },
+    {
+        "spec_score": "73",
+        "name": "vivo y20"
+    },
+    {
+        "spec_score": "81",
+        "name": "vivo y200 5g"
+    },
+    {
+        "spec_score": "81",
+        "name": "vivo y200 pro"
+    },
+    {
+        "spec_score": "80",
+        "name": "vivo y200e 5g 8gb ram"
+    },
+    {
+        "spec_score": "80",
+        "name": "vivo y200e 5g"
+    },
+    {
+        "spec_score": "71",
+        "name": "vivo y20a"
+    },
+    {
+        "spec_score": "72",
+        "name": "vivo y20g 64gb"
+    },
+    {
+        "spec_score": "74",
+        "name": "vivo y20i"
+    },
+    {
+        "spec_score": "73",
+        "name": "vivo y20g"
+    },
+    {
+        "spec_score": "74",
+        "name": "vivo y20t"
+    },
+    {
+        "spec_score": "73",
+        "name": "vivo y21 2021 128gb"
+    },
+    {
+        "spec_score": "73",
+        "name": "vivo y21 2021"
+    },
+    {
+        "spec_score": "71",
+        "name": "vivo y21a"
+    },
+    {
+        "spec_score": "89",
+        "name": "vivo y21d"
+    },
+    {
+        "spec_score": "75",
+        "name": "vivo y21e"
+    },
+    {
+        "spec_score": "73",
+        "name": "vivo y21g"
+    },
+    {
+        "spec_score": "77",
+        "name": "vivo y21t"
+    },
+    {
+        "spec_score": "73",
+        "name": "vivo y22 2022 4gb ram"
+    },
+    {
+        "spec_score": "74",
+        "name": "vivo y22 2022 128gb"
+    },
+    {
+        "spec_score": "73",
+        "name": "vivo y22 2022"
+    },
+    {
+        "spec_score": "75",
+        "name": "vivo y27 4g"
+    },
+    {
+        "spec_score": "80",
+        "name": "vivo y28 5g 6gb ram"
+    },
+    {
+        "spec_score": "80",
+        "name": "vivo y28 5g 8gb ram"
+    },
+    {
+        "spec_score": "74",
+        "name": "vivo y28e 128gb"
+    },
+    {
+        "spec_score": "79",
+        "name": "vivo y28 5g"
+    },
+    {
+        "spec_score": "74",
+        "name": "vivo y28e"
+    },
+    {
+        "spec_score": "78",
+        "name": "vivo y28s 8gb ram"
+    },
+    {
+        "spec_score": "77",
+        "name": "vivo y28s"
+    },
+    {
+        "spec_score": "78",
+        "name": "vivo y29 5g 256gb"
+    },
+    {
+        "spec_score": "78",
+        "name": "vivo y29 5g 6gb ram"
+    },
+    {
+        "spec_score": "78",
+        "name": "vivo y29 5g 8gb ram"
+    },
+    {
+        "spec_score": "78",
+        "name": "vivo y29 5g"
+    },
+    {
+        "spec_score": "75",
+        "name": "vivo y30 6gb ram"
+    },
+    {
+        "spec_score": "74",
+        "name": "vivo y30"
+    },
+    {
+        "spec_score": "81",
+        "name": "vivo y300 256gb"
+    },
+    {
+        "spec_score": "79",
+        "name": "vivo y300 plus"
+    },
+    {
+        "spec_score": "81",
+        "name": "vivo y300"
+    },
+    {
+        "spec_score": "79",
+        "name": "vivo y31 5g 6gb ram"
+    },
+    {
+        "spec_score": "76",
+        "name": "vivo y31 2021"
+    },
+    {
+        "spec_score": "78",
+        "name": "vivo y31 5g"
+    },
+    {
+        "spec_score": "82",
+        "name": "vivo y31 pro 256gb"
+    },
+    {
+        "spec_score": "89",
+        "name": "vivo y31d"
+    },
+    {
+        "spec_score": "82",
+        "name": "vivo y31 pro"
+    },
+    {
+        "spec_score": "78",
+        "name": "vivo y33s"
+    },
+    {
+        "spec_score": "78",
+        "name": "vivo y33t"
+    },
+    {
+        "spec_score": "77",
+        "name": "vivo y35 2022"
+    },
+    {
+        "spec_score": "78",
+        "name": "vivo y36"
+    },
+    {
+        "spec_score": "79",
+        "name": "vivo y39 256gb"
+    },
+    {
+        "spec_score": "79",
+        "name": "vivo y39"
+    },
+    {
+        "spec_score": "83",
+        "name": "vivo y400"
+    },
+    {
+        "spec_score": "85",
+        "name": "vivo y400 pro 256gb"
+    },
+    {
+        "spec_score": "83",
+        "name": "vivo y400 256gb"
+    },
+    {
+        "spec_score": "86",
+        "name": "vivo y400 pro"
+    },
+    {
+        "spec_score": "74",
+        "name": "vivo y37c"
+    },
+    {
+        "spec_score": "70",
+        "name": "vivo y3s"
+    },
+    {
+        "spec_score": "83",
+        "name": "vivo y500"
+    },
+    {
+        "spec_score": "77",
+        "name": "vivo y50 5g"
+    },
+    {
+        "spec_score": "86",
+        "name": "vivo y500 pro"
+    },
+    {
+        "spec_score": "76",
+        "name": "vivo y50"
+    },
+    {
+        "spec_score": "80",
+        "name": "vivo y500i"
+    },
+    {
+        "spec_score": "76",
+        "name": "vivo y50e"
+    },
+    {
+        "spec_score": "78",
+        "name": "vivo y51 2020"
+    },
+    {
+        "spec_score": "77",
+        "name": "vivo y50i"
+    },
+    {
+        "spec_score": "78",
+        "name": "vivo y51a"
+    },
+    {
+        "spec_score": "78",
+        "name": "vivo y51a 6gb ram"
+    },
+    {
+        "spec_score": "66",
+        "name": "vivo y53"
+    },
+    {
+        "spec_score": "78",
+        "name": "vivo y56"
+    },
+    {
+        "spec_score": "76",
+        "name": "vivo y53s 4g"
+    },
+    {
+        "spec_score": "78",
+        "name": "vivo y56 4gb ram"
+    },
+    {
+        "spec_score": "79",
+        "name": "vivo y58"
+    },
+    {
+        "spec_score": "67",
+        "name": "vivo y71i"
+    },
+    {
+        "spec_score": "70",
+        "name": "vivo y69"
+    },
+    {
+        "spec_score": "79",
+        "name": "vivo y72 5g"
+    },
+    {
+        "spec_score": "79",
+        "name": "vivo y73 2021"
+    },
+    {
+        "spec_score": "77",
+        "name": "vivo y75 5g"
+    },
+    {
+        "spec_score": "79",
+        "name": "vivo y75"
+    },
+    {
+        "spec_score": "71",
+        "name": "vivo y81"
+    },
+    {
+        "spec_score": "72",
+        "name": "vivo y83 pro"
+    },
+    {
+        "spec_score": "69",
+        "name": "vivo y90"
+    },
+    {
+        "spec_score": "71",
+        "name": "vivo y91 3gb ram"
+    },
+    {
+        "spec_score": "71",
+        "name": "vivo y91i 32gb"
+    },
+    {
+        "spec_score": "71",
+        "name": "vivo y91i"
+    },
+    {
+        "spec_score": "72",
+        "name": "vivo y93 64gb"
+    },
+    {
+        "spec_score": "72",
+        "name": "vivo y95"
+    },
+    {
+        "spec_score": "72",
+        "name": "vivo y93"
+    },
+    {
+        "spec_score": "74",
+        "name": "vivo z1 pro 6gb ram"
+    },
+    {
+        "spec_score": "74",
+        "name": "vivo z1 pro"
+    },
+    {
+        "spec_score": "79",
+        "name": "vivo z1x 4gb ram"
+    },
+    {
+        "spec_score": "79",
+        "name": "vivo z1x"
+    },
+    {
+        "spec_score": "80",
+        "name": "vivo z1x 8gb ram"
+    }
+]
